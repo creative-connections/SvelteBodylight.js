@@ -581,7 +581,7 @@
       startInput.disabled = entry.role === 'none' || entry.role === 'output';
       startInput.addEventListener('input', () => {
         entry.value = readNumeric(startInput.value, entry.value);
-        updatePreview();
+        schedulePreview();
       });
       startCell.appendChild(startInput);
       row.appendChild(startCell);
@@ -614,7 +614,7 @@
       valueInput.addEventListener('input', () => {
         const parsed = readNumeric(valueInput.value, entry.role === 'input' ? entry.min : entry.value);
         if (entry.role === 'input') entry.min = parsed; else entry.value = parsed;
-        updatePreview();
+        schedulePreview();
       });
       valueCell.appendChild(valueInput);
       row.appendChild(valueCell);
@@ -626,7 +626,7 @@
       maxInput.step = 'any';
       maxInput.value = String(entry.max);
       maxInput.disabled = entry.role !== 'input';
-      maxInput.addEventListener('input', () => { entry.max = readNumeric(maxInput.value, entry.max); updatePreview(); });
+      maxInput.addEventListener('input', () => { entry.max = readNumeric(maxInput.value, entry.max); schedulePreview(); });
       maxCell.appendChild(maxInput);
       row.appendChild(maxCell);
 
@@ -637,7 +637,7 @@
       stepInput.step = 'any';
       stepInput.value = String(entry.step);
       stepInput.disabled = entry.role !== 'input';
-      stepInput.addEventListener('input', () => { entry.step = readNumeric(stepInput.value, entry.step); updatePreview(); });
+      stepInput.addEventListener('input', () => { entry.step = readNumeric(stepInput.value, entry.step); schedulePreview(); });
       stepCell.appendChild(stepInput);
       row.appendChild(stepCell);
 
@@ -677,7 +677,7 @@
       labelInput.className = 'compact';
       labelInput.placeholder = variable.description || variable.name;
       labelInput.value = entry.label ?? '';
-      labelInput.addEventListener('input', () => { entry.label = labelInput.value.trim(); updatePreview(); });
+      labelInput.addEventListener('input', () => { entry.label = labelInput.value.trim(); schedulePreview(); });
       labelCell.appendChild(labelInput);
       row.appendChild(labelCell);
 
@@ -691,7 +691,7 @@
       chartInput.title = 'One chart, or several separated by commas. A curve may belong to more than one plot -- a ventricular pressure appears both as a trend and as the pressure axis of a PV loop.';
       chartInput.value = entry.chart ?? '';
       chartInput.disabled = entry.role !== 'output';
-      chartInput.addEventListener('input', () => { entry.chart = chartInput.value.trim(); updatePreview(); });
+      chartInput.addEventListener('input', () => { entry.chart = chartInput.value.trim(); schedulePreview(); });
       chartCell.appendChild(chartInput);
       row.appendChild(chartCell);
 
@@ -1065,6 +1065,41 @@
     }
   }
 
+  /**
+   * How long the page waits after the last keystroke before it redraws the preview.
+   *
+   * Short enough that nobody waits for it on purpose, long enough that typing a word costs one
+   * redraw instead of one per letter.
+   */
+  const PREVIEW_PAUSE = 300;
+  let previewTimer = 0;
+
+  /**
+   * Redraw the preview once the typing stops.
+   *
+   * `updatePreview()` rebuilds the whole experiment json, redraws the chart-axis section and
+   * rewrites the preview textarea. On a model with a couple of hundred variables that is about
+   * a second, and bound to `input` it ran on every keystroke -- so a label typed into the table
+   * lagged a letter behind. Reported from outside the team on a model with 203 variables.
+   *
+   * Only the DRAWING waits. Every handler writes its value into the entry synchronously, so the
+   * json Export builds is the current one whether or not the preview has caught up -- which is
+   * why this is a pause and not a different event: binding to Enter or blur would have left the
+   * preview stale for as long as the field has focus.
+   */
+  function schedulePreview() {
+    clearTimeout(previewTimer);
+    previewTimer = setTimeout(() => { previewTimer = 0; updatePreview(); }, PREVIEW_PAUSE);
+  }
+
+  /** Draw it now: leaving a field, and before anything reads what the page shows. */
+  function flushPreview() {
+    if (!previewTimer) return;
+    clearTimeout(previewTimer);
+    previewTimer = 0;
+    updatePreview();
+  }
+
   function updatePreview() {
     updateTimingSummary();
     if (!metadata) { jsonPreview.value = ''; exportButton.disabled = true; openButton.disabled = true; pageButton.disabled = true; chartWarnings.textContent = ''; return; }
@@ -1331,7 +1366,7 @@
       title.type = 'text';
       title.placeholder = 'Short title, e.g. "Hypoventilation"';
       title.value = step.title ?? '';
-      title.addEventListener('input', () => { step.title = title.value.trim(); updatePreview(); });
+      title.addEventListener('input', () => { step.title = title.value.trim(); schedulePreview(); });
       wrap.appendChild(title);
 
       const body = document.createElement('textarea');
@@ -1339,7 +1374,7 @@
       body.style.width = '100%';
       body.placeholder = 'What should the student do, and what should they watch?';
       body.value = step.text ?? '';
-      body.addEventListener('input', () => { step.text = body.value; updatePreview(); });
+      body.addEventListener('input', () => { step.text = body.value; schedulePreview(); });
       wrap.appendChild(body);
 
       const summary = document.createElement('p');
@@ -1537,18 +1572,28 @@
   el('bulk-output').addEventListener('click', () => applyRoleToVisible('output'));
   el('bulk-clear').addEventListener('click', () => applyRoleToVisible('none'));
 
-  searchInput.addEventListener('input', renderTable);
+  // Hledání přestavuje celou tabulku, takže platí totéž co o náhledu: jednou, až psaní ustane.
+  let searchTimer = 0;
+  searchInput.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(renderTable, PREVIEW_PAUSE);
+  });
   roleFilterSelect.addEventListener('change', renderTable);
   for (const input of [modelIdInput, experimentIdInput, experimentNameInput, experimentDescriptionInput,
                        stopTimeInput, stepSizeInput, intervalsPerSecondInput, timeUnitInput, timeFactorInput]) {
-    input.addEventListener('input', updatePreview);
+    input.addEventListener('input', schedulePreview);
   }
   updateTimingSummary();
+
+  // Leaving a field draws at once: Tab out of a label and the preview is already right, without
+  // waiting out the pause. Capture phase, because the fields come and go with the table.
+  document.addEventListener('focusout', flushPreview, true);
 
   // Runs the draft in the real simulator page. The experiment is handed over through
   // localStorage rather than the URL so a large configuration cannot overflow it, and so the
   // draft never has to be written to disk just to be looked at.
   openButton.addEventListener('click', () => {
+    flushPreview();
     const experiment = buildExperimentJson();
     if (!experiment.modelId) {
       exportStatus.textContent = 'Set a model id before opening the simulator.';
@@ -1667,6 +1712,7 @@
   }
 
   pageButton.addEventListener('click', async () => {
+    flushPreview();
     const experiment = buildExperimentJson();
     if (!experiment.modelId) {
       exportStatus.textContent = 'Set a model id before exporting.';
@@ -1698,6 +1744,7 @@
   });
 
   exportButton.addEventListener('click', () => {
+    flushPreview();
     const experiment = buildExperimentJson();
     if (!experiment.modelId) {
       exportStatus.textContent = 'Set a model id before exporting.';
