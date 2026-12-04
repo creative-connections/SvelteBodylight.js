@@ -420,8 +420,22 @@
     if (!(max > min)) max = min + (scale > 0 ? scale : 1);
 
     const span = max - min;
-    const step = Number((span / 200).toPrecision(2));
-    return { min, max, step: step > 0 ? step : span / 200 };
+    const rounded = Number((span / 200).toPrecision(2));
+    const step = rounded > 0 ? rounded : span / 200;
+    // The start value has to sit ON the slider grid, and rounding the step to two significant
+    // figures breaks the span = 200 * step that put it there. An HTML slider holds only its grid
+    // points, so the page would show a different number than the experiment declares -- and
+    // `check:experiments` refuses the file outright. It refused two sliders out of four in the
+    // first experiment somebody outside the team built with this editor (2026-12-01), and both
+    // were this arithmetic, not their doing: a start of 3.64387 with a step of 0.073 lands
+    // 99.83 steps above the minimum.
+    //
+    // Both ends are therefore pulled IN to a whole number of steps from the start. Inwards, never
+    // outwards, so a declared bound -- a concentration that may not go negative -- is never
+    // crossed to make the arithmetic come out.
+    const lower = step > 0 ? base - Math.floor((base - min) / step) * step : min;
+    const upper = step > 0 ? base + Math.floor((max - base) / step) * step : max;
+    return { min: lower, max: upper > lower ? upper : lower + step, step };
   }
 
   // min/max/nominal live in SI units, like `start`; the sliders work in display units.
