@@ -36,6 +36,17 @@
   .bulk-actions { display: flex; gap: 6px; flex-wrap: wrap; }
   .bulk-actions button { padding: 6px 10px; font-size: 13px; }
   input.compact { width: 90px; }
+  select.compact { max-width: 170px; }
+  tr.control-detail > td { background: #f6f8f5; border-top: none; padding: 6px 10px 12px; }
+  .detail-name { font: 11px ui-monospace, monospace; color: #4c635c; }
+  .choice-line { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+  .choice-rank { font-size: 12px; color: #4a544e; min-width: 4.5rem; }
+  .choice-rank.wide { min-width: 9.5rem; }
+  input.choice-label { flex: 1 1 24rem; min-width: 14rem; }
+  .choice-note { font-size: 12px; color: #4a544e; margin-top: 6px; max-width: 78ch; }
+  .choice-note.warn { color: #9b2c2c; }
+  .choice-position { font-size: 12px; color: #2f3e38; display: inline-flex; align-items: center; gap: 4px; }
+  button.small { padding: 3px 8px; font-size: 12px; }
   .count-badge { font: 11px ui-monospace, monospace; background: #eef1ec; border-radius: 999px; padding: 3px 10px; color: #4c635c; }
   .json-preview { width: 100%; min-height: 220px; font: 12px ui-monospace, monospace; }
   .actions { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -141,6 +152,7 @@
   <section class="panel">
     <h2>3. Assign roles to variables <span id="variable-count" class="count-badge"></span></h2>
     <p class="section-note"><strong>Causality</strong> is what the FMU declares and cannot be edited. The choice is <strong>Role</strong>, five columns along. A variable marked <span class="tunable-hint">tunable</span> can take the input role even though its causality says <em>parameter</em> — many models from Dymola declare no inputs at all and expose block constants as tunable parameters instead.</p>
+    <p class="section-note"><strong>Control</strong> is what the student is given: a slider, a box to tick, a switch of named positions, or a quantity handed over in doses. The positions themselves &mdash; and which position of a switch a control is shown in &mdash; are edited in the strip that opens under the row, because they are words and not numbers. A switch needs no slider range: its minimum, maximum and step follow from its positions.</p>
     <div class="row">
       <div class="field wide">
         <label for="search">Search by name</label>
@@ -176,6 +188,7 @@
             <th>Declared range</th>
             <th>Start</th>
             <th>Role</th>
+            <th>Control</th>
             <th>Value / Min</th>
             <th>Max</th>
             <th>Step</th>
@@ -514,7 +527,14 @@
       unit: preferred.unit,
       label: '',
       chart: '',
-      primary: false
+      primary: false,
+      // '' is a slider. 'switch' is this tool's own word: the JSON says a switch by carrying
+      // `choices` and no `control` of its own, so the export writes `control` for exactly the
+      // two kinds that have one.
+      control: '',
+      choices: [],
+      dose: null,
+      visibleWhen: null
     };
     roleByName.set(variable.name, entry);
     return entry;
@@ -539,14 +559,292 @@
     return { visible, total: variables.length };
   }
 
+  /** A switch or a box to tick: an input drawn as named positions instead of a range. */
+  function hasChoices(entry) {
+    return entry.control === 'checkbox' || entry.control === 'switch';
+  }
+
+  /**
+   * The slider range a switch carries.
+   *
+   * A switch is drawn from its positions alone, so these three numbers never draw anything -- but
+   * every switch in the catalogue carries them and one check does read them: the probe that proves
+   * a control reaches the model moves the input by one `step` and asks whether any output moved.
+   * Deriving the step as the smallest gap between positions keeps that move landing ON a position;
+   * a flat 1 would write 1 into a switch that knows only 0 and 5, which is neither position -- and
+   * would make a working switch look dead.
+   */
+  function gridFromChoices(choices) {
+    const values = choices.map((choice) => Number(choice.value)).filter(Number.isFinite).sort((a, b) => a - b);
+    if (values.length === 0) return {};
+    const gaps = values.slice(1).map((value, index) => value - values[index]).filter((gap) => gap > 0);
+    return { min: values[0], max: values[values.length - 1], step: gaps.length > 0 ? Math.min(...gaps) : 1 };
+  }
+
+  /**
+   * A key of its own per position, minted once, so a set of translations stays with the position
+   * it belongs to.
+   *
+   * The same trap as the guided steps, which carry a key rather than their index: a position taken
+   * out of the middle shifts every later index, and the Czech label of one position would be put
+   * back under the English of another -- silently, because `writeText` merges whatever it finds at
+   * the key it is given.
+   */
+  let choicesMinted = 0;
+  const newChoice = (value, label) => ({ key: 'choice:minted:' + (choicesMinted += 1), value, label });
+
+  /** Rows whose control strip is open: opened by asking for a control, and by the toggle. */
+  const detailOpen = new Set();
+
+  /**
+   * Seeding the control the curator has just asked for.
+   *
+   * Two positions, because the smallest switch the contract accepts has two and a box to tick has
+   * exactly two. The first is where the model stands and the second is 0 -- or 1, when it stands
+   * on 0 -- because a tunable that becomes a switch is nearly always a weight or a flag, and the
+   * catalogue's convention is the working mode first ("gene active" = 1, ticked). Seeding from the
+   * slider range this tool proposes would have given a 0/1 flag the positions 3 and -1.
+   * The labels are left EMPTY on purpose: `checkExperiment` refuses a position without words, and
+   * what a position says is the one thing about a switch that no tool can guess.
+   */
+  function seedControl(entry) {
+    if (hasChoices(entry) && entry.choices.length < 2) {
+      const start = Number.isFinite(Number(entry.value)) ? Number(entry.value) : 1;
+      entry.choices = [newChoice(start, ''), newChoice(start !== 0 ? 0 : 1, '')];
+      entry.value = start;
+    }
+    // A box to tick is two states and nothing else; coming from a three-position switch, the
+    // positions past the second are dropped here rather than exported into a refusal.
+    if (entry.control === 'checkbox') entry.choices = entry.choices.slice(0, 2);
+    if (entry.control === 'dose' && !(Number(entry.dose) > 0)) entry.dose = Number(entry.step) > 0 ? Number(entry.step) : 1;
+    if (!hasChoices(entry)) entry.choices = [];
+    if (entry.control !== 'dose') entry.dose = null;
+  }
+
+  /**
+   * The strip under a row: the positions of a switch, the size of a dose, and the position of
+   * another switch this control is shown in.
+   *
+   * A strip and not more columns, because what it holds is words -- a position's label is as long
+   * as a sentence -- and because most rows never need it.
+   */
+  function controlDetailRow(variable, entry, switches) {
+    const row = document.createElement('tr');
+    row.className = 'control-detail';
+    const cell = document.createElement('td');
+    cell.colSpan = 13;
+    row.appendChild(cell);
+
+    const name = document.createElement('span');
+    name.className = 'detail-name';
+    name.textContent = variable.name;
+    cell.appendChild(name);
+
+    const note = (text, warn) => {
+      const paragraph = document.createElement('p');
+      paragraph.className = warn ? 'choice-note warn' : 'choice-note';
+      paragraph.textContent = text;
+      cell.appendChild(paragraph);
+      return paragraph;
+    };
+
+    if (hasChoices(entry)) {
+      note(entry.control === 'checkbox'
+        ? 'A box to tick has exactly two positions, and the first one is the ticked one. Both need words: the student reads those, never the numbers.'
+        : 'One line per position, in the order the buttons appear. Each needs a value the model understands and words the student reads.');
+
+      entry.choices.forEach((choice, index) => {
+        const line = document.createElement('div');
+        line.className = 'choice-line';
+
+        const rank = document.createElement('span');
+        rank.className = 'choice-rank';
+        rank.textContent = entry.control === 'checkbox' ? (index === 0 ? 'ticked' : 'unticked') : String(index + 1) + '.';
+        line.appendChild(rank);
+
+        const value = numberField(choice.value, 'value', '5.5rem');
+        value.className = 'choice-value';
+        value.dataset.name = variable.name;
+        value.dataset.index = String(index);
+        value.addEventListener('input', () => {
+          const parsed = Number(value.value);
+          if (value.value.trim() === '' || !Number.isFinite(parsed)) return;
+          // The start follows the position it was standing on. Without this, changing a position's
+          // value leaves the experiment starting at a number that is no longer a position -- which
+          // the contract refuses, rightly, in a file this tool wrote.
+          if (Number(entry.value) === Number(choice.value)) entry.value = parsed;
+          choice.value = parsed;
+          schedulePreview();
+        });
+        line.appendChild(value);
+
+        const label = document.createElement('input');
+        label.type = 'text';
+        label.className = 'choice-label';
+        label.dataset.name = variable.name;
+        label.dataset.index = String(index);
+        label.placeholder = 'What the student reads on this position';
+        label.value = choice.label ?? '';
+        label.addEventListener('input', () => {
+          choice.label = label.value.trim();
+          // The start is picked by these words, so they follow the typing -- re-rendering the table
+          // instead would take the caret out of this field mid-word.
+          const start = [...document.querySelectorAll('select.start-position')].find((select) => select.dataset.name === variable.name);
+          const option = start?.options[index];
+          if (option) option.textContent = (choice.label || 'position ' + (index + 1)) + ' (' + choice.value + ')';
+          schedulePreview();
+        });
+        line.appendChild(label);
+
+        if (entry.control === 'switch' && entry.choices.length > 2) {
+          const remove = document.createElement('button');
+          remove.type = 'button';
+          remove.className = 'small';
+          remove.textContent = 'Remove';
+          remove.addEventListener('click', () => { entry.choices.splice(index, 1); renderTable(); updatePreview(); });
+          line.appendChild(remove);
+        }
+        cell.appendChild(line);
+      });
+
+      if (entry.control === 'switch') {
+        const line = document.createElement('div');
+        line.className = 'choice-line';
+        const add = document.createElement('button');
+        add.type = 'button';
+        add.className = 'small add-choice';
+        add.dataset.name = variable.name;
+        add.textContent = 'Add position';
+        add.addEventListener('click', () => {
+          const grid = gridFromChoices(entry.choices);
+          const next = Number(grid.max ?? 0) + Number(grid.step ?? 1);
+          entry.choices.push(newChoice(next, ''));
+          renderTable();
+          updatePreview();
+        });
+        line.appendChild(add);
+        cell.appendChild(line);
+      }
+    }
+
+    if (entry.control === 'dose') {
+      const line = document.createElement('div');
+      line.className = 'choice-line';
+      const rank = document.createElement('span');
+      rank.className = 'choice-rank wide';
+      rank.textContent = 'One dose adds';
+      line.appendChild(rank);
+      const size = numberField(entry.dose, 'dose', '6rem');
+      size.className = 'dose-size';
+      size.dataset.name = variable.name;
+      size.addEventListener('input', () => { entry.dose = readNumeric(size.value, entry.dose); schedulePreview(); });
+      line.appendChild(size);
+      const unit = document.createElement('span');
+      unit.className = 'choice-rank';
+      unit.textContent = entry.unit || '(no unit)';
+      line.appendChild(unit);
+      cell.appendChild(line);
+      note('A dose is an event, not a setting: the button adds this much to what has been given so far, and a fresh run starts from nothing again. Max, above, is the total the doses may add up to.');
+    }
+
+    // Which position of another switch this control is shown in. A slider that belongs to one mode
+    // of the model is how a switch earns its keep -- and until now it was the half of a switch
+    // that could not be made here at all.
+    const others = switches.filter(([otherName]) => otherName !== variable.name);
+    const when = document.createElement('div');
+    when.className = 'choice-line';
+    const whenLabel = document.createElement('span');
+    whenLabel.className = 'choice-rank wide';
+    whenLabel.textContent = 'Shown only when';
+    when.appendChild(whenLabel);
+
+    const whenSelect = document.createElement('select');
+    whenSelect.className = 'compact shown-when';
+    whenSelect.dataset.name = variable.name;
+    whenSelect.disabled = others.length === 0;
+    const always = document.createElement('option');
+    always.value = '';
+    always.textContent = others.length === 0 ? 'always (no switch to depend on yet)' : 'always';
+    whenSelect.appendChild(always);
+    for (const [otherName, other] of others) {
+      const option = document.createElement('option');
+      option.value = otherName;
+      option.textContent = other.label || otherName;
+      if (entry.visibleWhen?.name === otherName) option.selected = true;
+      whenSelect.appendChild(option);
+    }
+    whenSelect.addEventListener('change', () => {
+      const chosen = whenSelect.value;
+      const other = roleByName.get(chosen);
+      entry.visibleWhen = chosen && other ? { name: chosen, value: [Number(other.choices[0]?.value ?? 0)] } : null;
+      renderTable();
+      updatePreview();
+    });
+    when.appendChild(whenSelect);
+
+    if (entry.visibleWhen) {
+      const other = roleByName.get(entry.visibleWhen.name);
+      for (const choice of other?.choices ?? []) {
+        const holder = document.createElement('label');
+        holder.className = 'choice-position';
+        const box = document.createElement('input');
+        box.type = 'checkbox';
+        box.className = 'shown-at';
+        box.dataset.name = variable.name;
+        box.dataset.value = String(choice.value);
+        box.checked = entry.visibleWhen.value.some((value) => Number(value) === Number(choice.value));
+        box.addEventListener('change', () => {
+          const kept = entry.visibleWhen.value.filter((value) => Number(value) !== Number(choice.value));
+          entry.visibleWhen.value = box.checked ? [...kept, Number(choice.value)].sort((a, b) => a - b) : kept;
+          // No position left means the control is never on the screen, which is never what anyone
+          // means by it: say "always" instead, out loud, by clearing the rule.
+          if (entry.visibleWhen.value.length === 0) entry.visibleWhen = null;
+          renderTable();
+          updatePreview();
+        });
+        holder.appendChild(box);
+        holder.appendChild(document.createTextNode(choice.label || String(choice.value)));
+        when.appendChild(holder);
+      }
+    }
+    cell.appendChild(when);
+
+    if (entry.visibleWhen) {
+      const other = roleByName.get(entry.visibleWhen.name);
+      const offered = (other?.choices ?? []).map((choice) => Number(choice.value));
+      const stale = entry.visibleWhen.value.filter((value) => !offered.includes(Number(value)));
+      // Said out loud rather than quietly tidied away: the curator moved a position out from under
+      // a rule that names it, and tidying here would hide the one thing worth seeing.
+      if (stale.length > 0) {
+        note('This rule also names ' + stale.join(', ') + ', which "' + entry.visibleWhen.name
+          + '" no longer offers -- the contract check will refuse that.', true);
+      }
+    }
+
+    return row;
+  }
+
+
   function renderTable() {
     if (!metadata) return;
     const { visible, total } = visibleVariables();
     variableCountBadge.textContent = `${visible.length} / ${total} real variables`;
 
     variablesBody.innerHTML = '';
+    // Every switch on the page, for the "shown only when" of each row: a control can be given a
+    // position of any OTHER switch, and that list cannot be built from inside one row.
+    const switches = [...roleByName.entries()].filter(
+      ([, other]) => other.role === 'input' && hasChoices(other) && other.choices.length >= 2
+    );
     for (const variable of visible) {
       const entry = ensureRoleEntry(variable);
+      // A switch starts in one of its positions. Taking the starting position out leaves the start
+      // on a number that is no longer offered, and a select with nothing selected shows the first
+      // while the export writes the old number -- so the two are brought back together here.
+      if (hasChoices(entry) && entry.choices.length > 0
+        && !entry.choices.some((choice) => Number(choice.value) === Number(entry.value))) {
+        entry.value = Number(entry.choices[0].value);
+      }
       const options = optionsForEntry(variable, entry);
       const row = document.createElement('tr');
 
@@ -587,17 +885,34 @@
       row.appendChild(boundsCell);
 
       const startCell = document.createElement('td');
-      const startInput = document.createElement('input');
-      startInput.type = 'number';
-      startInput.className = 'compact';
-      startInput.step = 'any';
-      startInput.value = String(entry.value);
-      startInput.disabled = entry.role === 'none' || entry.role === 'output';
-      startInput.addEventListener('input', () => {
-        entry.value = readNumeric(startInput.value, entry.value);
-        schedulePreview();
-      });
-      startCell.appendChild(startInput);
+      if (hasChoices(entry)) {
+        // A switch starts in one of its positions -- the contract refuses anything else, and a
+        // number field here is a way to type the one value the page could not show.
+        const startSelect = document.createElement('select');
+        startSelect.className = 'compact start-position';
+        startSelect.dataset.name = variable.name;
+        entry.choices.forEach((choice, index) => {
+          const option = document.createElement('option');
+          option.value = String(choice.value);
+          option.textContent = (choice.label || 'position ' + (index + 1)) + ' (' + choice.value + ')';
+          if (Number(choice.value) === Number(entry.value)) option.selected = true;
+          startSelect.appendChild(option);
+        });
+        startSelect.addEventListener('change', () => { entry.value = Number(startSelect.value); updatePreview(); });
+        startCell.appendChild(startSelect);
+      } else {
+        const startInput = document.createElement('input');
+        startInput.type = 'number';
+        startInput.className = 'compact';
+        startInput.step = 'any';
+        startInput.value = String(entry.value);
+        startInput.disabled = entry.role === 'none' || entry.role === 'output';
+        startInput.addEventListener('input', () => {
+          entry.value = readNumeric(startInput.value, entry.value);
+          schedulePreview();
+        });
+        startCell.appendChild(startInput);
+      }
       row.appendChild(startCell);
 
       const roleCell = document.createElement('td');
@@ -618,13 +933,64 @@
       roleCell.appendChild(roleSelect);
       row.appendChild(roleCell);
 
+      // What the student is handed. Only an input has one -- a parameter is a number the page
+      // shows in its list and an output is a reading, and neither has anything to press.
+      const controlCell = document.createElement('td');
+      const controlSelect = document.createElement('select');
+      controlSelect.className = 'control-kind';
+      controlSelect.dataset.name = variable.name;
+      controlSelect.disabled = entry.role !== 'input';
+      controlSelect.title = 'A slider, a box to tick, a switch of named positions, or a quantity handed over in doses.';
+      for (const [value, text] of [['', 'slider'], ['checkbox', 'checkbox'], ['switch', 'switch'], ['dose', 'dose']]) {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = text;
+        if (value === entry.control) option.selected = true;
+        controlSelect.appendChild(option);
+      }
+      controlSelect.addEventListener('change', () => {
+        entry.control = controlSelect.value;
+        seedControl(entry);
+        // The strip carries everything the new control still needs, so it opens with it: asking
+        // for a switch and being given two unnamed buttons with nowhere to name them is how a
+        // tool teaches people to go back to editing the json by hand.
+        if (entry.control) detailOpen.add(variable.name);
+        renderTable();
+        updatePreview();
+      });
+      controlCell.appendChild(controlSelect);
+
+      if (entry.role === 'input') {
+        const toggle = document.createElement('button');
+        toggle.type = 'button';
+        toggle.className = 'small detail-toggle';
+        toggle.dataset.name = variable.name;
+        toggle.textContent = detailOpen.has(variable.name) ? 'Hide' : 'Edit';
+        toggle.title = 'Positions, dose size, and the switch position this control is shown in.';
+        toggle.addEventListener('click', () => {
+          if (detailOpen.has(variable.name)) detailOpen.delete(variable.name);
+          else detailOpen.add(variable.name);
+          renderTable();
+        });
+        controlCell.appendChild(document.createTextNode(' '));
+        controlCell.appendChild(toggle);
+      }
+      row.appendChild(controlCell);
+
+      // A switch's range follows from its positions, so the three cells show the derived numbers
+      // and refuse the keyboard: two answers to one question in one file is how a page ends up
+      // drawing a grid the buttons do not stand on.
+      const grid = hasChoices(entry) ? gridFromChoices(entry.choices) : null;
+      const derived = 'This comes from the positions below, not from here.';
+
       const valueCell = document.createElement('td');
       const valueInput = document.createElement('input');
       valueInput.type = 'number';
       valueInput.className = 'compact';
       valueInput.step = 'any';
-      valueInput.value = String(entry.role === 'input' ? entry.min : entry.value);
-      valueInput.disabled = entry.role === 'none' || entry.role === 'output';
+      valueInput.value = String(grid ? grid.min ?? '' : entry.role === 'input' ? entry.min : entry.value);
+      valueInput.disabled = entry.role === 'none' || entry.role === 'output' || grid !== null;
+      if (grid) valueInput.title = derived;
       valueInput.addEventListener('input', () => {
         const parsed = readNumeric(valueInput.value, entry.role === 'input' ? entry.min : entry.value);
         if (entry.role === 'input') entry.min = parsed; else entry.value = parsed;
@@ -638,8 +1004,9 @@
       maxInput.type = 'number';
       maxInput.className = 'compact';
       maxInput.step = 'any';
-      maxInput.value = String(entry.max);
-      maxInput.disabled = entry.role !== 'input';
+      maxInput.value = String(grid ? grid.max ?? '' : entry.max);
+      maxInput.disabled = entry.role !== 'input' || grid !== null;
+      if (grid) maxInput.title = derived;
       maxInput.addEventListener('input', () => { entry.max = readNumeric(maxInput.value, entry.max); schedulePreview(); });
       maxCell.appendChild(maxInput);
       row.appendChild(maxCell);
@@ -649,14 +1016,18 @@
       stepInput.type = 'number';
       stepInput.className = 'compact';
       stepInput.step = 'any';
-      stepInput.value = String(entry.step);
-      stepInput.disabled = entry.role !== 'input';
+      stepInput.value = String(grid ? grid.step ?? '' : entry.step);
+      stepInput.disabled = entry.role !== 'input' || grid !== null;
+      if (grid) stepInput.title = derived;
       stepInput.addEventListener('input', () => { entry.step = readNumeric(stepInput.value, entry.step); schedulePreview(); });
       stepCell.appendChild(stepInput);
       row.appendChild(stepCell);
 
       const unitCell = document.createElement('td');
       const unitSelect = document.createElement('select');
+      // Addressed by class, not by position: a test that read it as the second select of the row
+      // broke the day a Control column was put in front of it, and read like a units defect.
+      unitSelect.className = 'unit-select';
       unitSelect.disabled = entry.role === 'none';
       for (const option of options) {
         const optionEl = document.createElement('option');
@@ -719,6 +1090,9 @@
       row.appendChild(primaryCell);
 
       variablesBody.appendChild(row);
+      if (entry.role === 'input' && detailOpen.has(variable.name)) {
+        variablesBody.appendChild(controlDetailRow(variable, entry, switches));
+      }
     }
   }
 
@@ -756,7 +1130,20 @@
       };
       const extras = extrasByVariable.get(entry.role + ':' + variable.name) ?? {};
       if (entry.role === 'input') {
-        inputs.push({ ...base, value: entry.value, min: entry.min, max: entry.max, step: entry.step, ...extras });
+        const item = { ...base, value: entry.value, min: entry.min, max: entry.max, step: entry.step };
+        const choices = hasChoices(entry) && entry.choices.length > 0 ? entry.choices : null;
+        if (choices) Object.assign(item, gridFromChoices(choices));
+        // A switch says what it is by carrying positions; only the other two kinds name a control.
+        if (entry.control === 'checkbox' || entry.control === 'dose') item.control = entry.control;
+        if (choices) item.choices = choices.map((choice) => ({ value: Number(choice.value), label: writeText(choice.key, choice.label) }));
+        if (entry.control === 'dose' && Number(entry.dose) > 0) item.dose = Number(entry.dose);
+        if (entry.visibleWhen && entry.visibleWhen.value.length > 0) {
+          const positions = entry.visibleWhen.value.map(Number);
+          // One position is a number, several are a list: a slider up in two of three positions of
+          // a switch is what the contract reads an array for.
+          item.visibleWhen = { name: entry.visibleWhen.name, value: positions.length === 1 ? positions[0] : positions };
+        }
+        inputs.push({ ...item, ...extras });
       } else if (entry.role === 'parameter') {
         parameters.push({ ...base, value: entry.value, ...extras });
       } else if (entry.role === 'output') {
@@ -892,13 +1279,22 @@
   /**
    * A variable keeps what this editor does not edit, by role.
    *
-   * The table edits a label, a unit, a value and a range; a switch's `choices` and a slider's
-   * `visibleWhen` are not in it, and rebuilding each variable from the table alone would drop them
-   * on the first export -- the way `restart` was nearly dropped from steps, and the PV loop's axis
-   * from charts. Keyed by role as well as name: a switch turned into an output has no use for its
-   * positions.
+   * The table edits a label, a unit, a value, a range and -- since 6 December 2026 -- the control:
+   * a box to tick, a switch of named positions, the dose a quantity is handed over in, and which
+   * position of another switch the control is shown in. What stays in this map is the hint under a
+   * control, a dose's verb, a leftover description; rebuilding each variable from the table alone
+   * would drop those on the first export -- the way `restart` was nearly dropped from steps, and
+   * the PV loop's axis from charts. Keyed by role as well as name: a switch turned into an output
+   * has no use for its positions.
+   *
+   * Taking `control` over was forced by taking `choices` over, and that is the half worth
+   * writing down: a dose is `control: "dose"`, so leaving `control` in this map while creating
+   * `choices` here would have written a checkbox's control from one place and a dose's from
+   * another, and the first dose loaded would have come out a slider. Four kinds in one select
+   * instead -- while `dose` and `doseVerb` stay above, because a dose's size is a number the
+   * table can hold and its verb is a word only the curator has.
    */
-  const VARIABLE_FIELDS_THIS_TOOL_EDITS = new Set(['name', 'label', 'unit', 'displayFactor', 'displayOffset', 'value', 'min', 'max', 'step', 'primary', 'chart']);
+  const VARIABLE_FIELDS_THIS_TOOL_EDITS = new Set(['name', 'label', 'unit', 'displayFactor', 'displayOffset', 'value', 'min', 'max', 'step', 'primary', 'chart', 'control', 'choices', 'dose', 'visibleWhen']);
   const extrasByVariable = new Map();
   /**
    * Experiment-level fields this editor does not edit -- the views switch, the language its plain
@@ -1201,7 +1597,24 @@
           step: Number.isFinite(item.step) ? item.step : entry.step,
           unit: item.unit,
           curatedUnit: curatedUnitOf(item),
-          label: readText('label:' + item.name, item.label)
+          label: readText('label:' + item.name, item.label),
+          // The control, out of the leftovers map and onto the table. A position's words go
+          // through readText under a key of its own, so a set of translations comes back whole
+          // even after the positions have been edited.
+          control: item.control === 'checkbox' || item.control === 'dose' ? item.control
+            : Array.isArray(item.choices) && item.choices.length > 0 ? 'switch' : '',
+          choices: (item.choices ?? []).map((choice, index) => ({
+            key: 'choice:' + item.name + ':' + index,
+            value: Number(choice?.value),
+            label: readText('choice:' + item.name + ':' + index, choice?.label)
+          })),
+          dose: Number(item.dose) > 0 ? Number(item.dose) : null,
+          visibleWhen: item.visibleWhen?.name
+            ? {
+                name: item.visibleWhen.name,
+                value: (Array.isArray(item.visibleWhen.value) ? item.visibleWhen.value : [item.visibleWhen.value]).map(Number)
+              }
+            : null
         });
       }
       for (const item of experiment.parameters ?? []) {
