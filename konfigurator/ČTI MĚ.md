@@ -28,6 +28,7 @@ Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez př
 | Normální krevní oběh | `metadata/normal-circulation.json` | 657 |
 | Normální oběh (z OPM diagramu) | `metadata/normal-circulation-opm.json` | 225 |
 | Respirace s mrtvým prostorem a chemoreflexem | `metadata/respiration-chemoreflex.json` | 875 |
+| Mechanika dýchání a nerovnoměrná plíce | `metadata/respiration-mechanics.json` | 909 |
 | Vytápění místnosti | `metadata/room-heating.json` | 9 |
 | Vytápění místnosti (varianta) | `metadata/room-heating-variant.json` | 9 |
 | Samoobslužná myčka (OPM, kvalitativní) | `metadata/self-service-car-wash.json` | 54 |
@@ -52,5 +53,10 @@ komponentami, který tenhle balík nenese.
   4860 v pořádku, 4865 ne.
 - **Jedna osa na graf.** Veličiny různých řádů se v jednom grafu splácnou do rovnoběžek.
 - **Čísla v textech kroků musí být odečtená z běžícího modelu**, ne odhadnutá.
+
+## Kterou verzi balíku máte
+
+V zipu leží vedle téhle čtimě soubor **VERZE.txt** s datem a otiskem obsahu. Podle něj se pozná,
+jestli máte ten nejnovější balík, i když se dva zipy jmenují stejně; odkaz na novější je v něm.
 
 Podrobný návod ke konfigurátoru má kurátor.
