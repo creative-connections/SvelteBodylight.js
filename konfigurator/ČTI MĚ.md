@@ -19,7 +19,7 @@ Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez př
 | Tepenný strom a pulzová vlna | `metadata/arterial-tree.json` | 2663 |
 | Dodání dortu (OPM, kvalitativní) | `metadata/cake-providing.json` | 54 |
 | Kávovar (OPM, kvalitativní) | `metadata/coffee-brewing.json` | 31 |
-| Disociační křivky O₂ a CO₂ | `metadata/dissociation-curves.json` | 945 |
+| Disociační křivky O₂ a CO₂ | `metadata/dissociation-curves.json` | 981 |
 | Zásoba železa ve ferritinu | `metadata/ferritin.json` | 39 |
 | Zásoba železa ve ferritinu (varianta) | `metadata/ferritin-variant.json` | 41 |
 | Hodgkin–Huxley — dráždivá membrána | `metadata/hodgkin-huxley.json` | 94 |
