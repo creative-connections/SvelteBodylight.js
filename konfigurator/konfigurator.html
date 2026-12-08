@@ -152,7 +152,7 @@
   <section class="panel">
     <h2>3. Assign roles to variables <span id="variable-count" class="count-badge"></span></h2>
     <p class="section-note"><strong>Causality</strong> is what the FMU declares and cannot be edited. The choice is <strong>Role</strong>, five columns along. A variable marked <span class="tunable-hint">tunable</span> can take the input role even though its causality says <em>parameter</em> — many models from Dymola declare no inputs at all and expose block constants as tunable parameters instead.</p>
-    <p class="section-note"><strong>Control</strong> is what the student is given: a slider, a box to tick, a switch of named positions, or a quantity handed over in doses. The positions themselves &mdash; and which position of a switch a control is shown in &mdash; are edited in the strip that opens under the row, because they are words and not numbers. A switch needs no slider range: its minimum, maximum and step follow from its positions.</p>
+    <p class="section-note"><strong>Control</strong> is what the student is given: a slider, a box to tick, a switch of named positions, or a quantity handed over in doses. <strong>It stays grey until the row's Role is <em>input</em></strong> &mdash; only an input is given a control. A control that is shown only in one position of a switch (<em>Shown only when</em>) can name that switch once the switch itself is set up, so make the switch first. The positions themselves &mdash; and which position of a switch a control is shown in &mdash; are edited in the strip that opens under the row, because they are words and not numbers. A switch needs no slider range: its minimum, maximum and step follow from its positions.</p>
     <div class="row">
       <div class="field wide">
         <label for="search">Search by name</label>
@@ -940,7 +940,12 @@
       controlSelect.className = 'control-kind';
       controlSelect.dataset.name = variable.name;
       controlSelect.disabled = entry.role !== 'input';
-      controlSelect.title = 'A slider, a box to tick, a switch of named positions, or a quantity handed over in doses.';
+      // A grey select says nothing about why it is grey: a collaborator looked for the switch in
+      // this column, found it disabled on every row he had not yet made an input, and stopped
+      // (2026-12-07). The reason goes on the select itself and in the note above the table.
+      controlSelect.title = entry.role === 'input'
+        ? 'A slider, a box to tick, a switch of named positions, or a quantity handed over in doses.'
+        : 'Set Role to input first: only an input is given a control.';
       for (const [value, text] of [['', 'slider'], ['checkbox', 'checkbox'], ['switch', 'switch'], ['dose', 'dose']]) {
         const option = document.createElement('option');
         option.value = value;
