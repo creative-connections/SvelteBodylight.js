@@ -47,6 +47,15 @@
   .choice-note.warn { color: #9b2c2c; }
   .choice-position { font-size: 12px; color: #2f3e38; display: inline-flex; align-items: center; gap: 4px; }
   button.small { padding: 3px 8px; font-size: 12px; }
+  .order-lists { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 16px; }
+  .order-list { flex: 1 1 18rem; min-width: 0; }
+  .order-list h3 { margin: 0 0 4px; font-size: 13px; }
+  .order-list ol { margin: 0; padding-left: 1.6rem; font-size: 13px; }
+  .order-list li { padding: 2px 0; }
+  .order-line { display: flex; align-items: center; gap: 6px; }
+  .order-name { font: 12px ui-monospace, monospace; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .order-label { color: #687873; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .order-line button { padding: 1px 7px; font-size: 12px; flex: none; }
   .count-badge { font: 11px ui-monospace, monospace; background: #eef1ec; border-radius: 999px; padding: 3px 10px; color: #4c635c; }
   .json-preview { width: 100%; min-height: 220px; font: 12px ui-monospace, monospace; }
   .actions { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -168,6 +177,13 @@
           <option value="none">Unassigned</option>
         </select>
       </div>
+      <div class="field" style="min-width: 15rem">
+        <label for="row-order">Row order</label>
+        <select id="row-order">
+          <option value="">as in the model</option>
+          <option value="name">by name, der(x) after x</option>
+        </select>
+      </div>
       <div class="field wide">
         <label>Apply a role to every row shown</label>
         <div class="bulk-actions">
@@ -201,6 +217,7 @@
         <tbody id="variables-body"></tbody>
       </table>
     </div>
+    <div id="order-lists" class="order-lists" aria-live="polite"></div>
   </section>
 
   <section class="panel">
@@ -311,6 +328,8 @@
 
   const searchInput = el('search');
   const roleFilterSelect = el('role-filter');
+  const rowOrderSelect = el('row-order');
+  const orderLists = el('order-lists');
   const variablesBody = el('variables-body');
   const variableCountBadge = el('variable-count');
   const exportButton = el('export-button');
@@ -556,7 +575,34 @@
       if (roleFilter && entry.role !== roleFilter) return false;
       return true;
     });
+    if (rowOrderSelect.value === 'name') visible.sort(byNameDerAfter);
     return { visible, total: variables.length };
+  }
+
+  /**
+   * Rows by name, with each derivative right after its variable.
+   *
+   * Asked for by a collaborator (2026-12-15): in the model's order the derivatives of a model
+   * from Dymola come in a block of their own, far from what they differentiate, and a state and
+   * its rate are the two rows one compares when deciding what to plot. Sorting plain names alone
+   * puts every der(...) under the letter d, which is worse -- so the key is the name with the
+   * der( ) taken off, and the number of them taken off decides inside one name.
+   */
+  function nameKey(name) {
+    let base = name;
+    let depth = 0;
+    for (let match = /^der\((.*)\)$/.exec(base); match; match = /^der\((.*)\)$/.exec(base)) {
+      base = match[1];
+      depth += 1;
+    }
+    return { base, depth };
+  }
+  function byNameDerAfter(a, b) {
+    const x = nameKey(a.name);
+    const y = nameKey(b.name);
+    return x.base.localeCompare(y.base, 'en', { numeric: true, sensitivity: 'base' })
+      || x.depth - y.depth
+      || a.name.localeCompare(b.name, 'en');
   }
 
   /** A switch or a box to tick: an input drawn as named positions instead of a range. */
@@ -1098,6 +1144,84 @@
       if (entry.role === 'input' && detailOpen.has(variable.name)) {
         variablesBody.appendChild(controlDetailRow(variable, entry, switches));
       }
+    }
+    renderOrder();
+  }
+
+  /**
+   * The order of the controls, the readouts and the parameters on the page, with a way to change it.
+   *
+   * The page draws them in the order of the experiment, and until 2026-12-16 the only way to change
+   * that was to move whole blocks of the JSON by hand and open the file again: a collaborator asked
+   * for the iron model's food slider above the hepcidin switch and there was no button for it.
+   * Moving writes the same map a loaded experiment fills (curatedOrder), so the export, a reload and
+   * a move all agree; a variable given a role later comes at the end of its list.
+   */
+  const ORDER_TITLES = {
+    input: 'Inputs \u2014 order of the controls on the page',
+    parameter: 'Parameters \u2014 order in the list',
+    output: 'Outputs \u2014 order of the readouts'
+  };
+  function orderedOf(role) {
+    const items = (metadata?.variables ?? [])
+      .filter((variable) => roleByName.get(variable.name)?.role === role)
+      .map((variable) => ({ name: variable.name }));
+    return inCuratedOrder(role, items);
+  }
+  function moveInOrder(role, index, by) {
+    const list = orderedOf(role);
+    const target = index + by;
+    if (target < 0 || target >= list.length) return;
+    [list[index], list[target]] = [list[target], list[index]];
+    list.forEach((item, rank) => curatedOrder.set(role + ':' + item.name, rank));
+    renderOrder();
+    updatePreview();
+    // Keep the keyboard where it was: the button that moved the row is rebuilt with the list.
+    orderLists.querySelector('[data-order="' + role + ':' + target + ':' + (by < 0 ? 'up' : 'down') + '"]')?.focus();
+  }
+  function renderOrder() {
+    orderLists.innerHTML = '';
+    for (const role of ['input', 'parameter', 'output']) {
+      const list = orderedOf(role);
+      if (list.length < 2) continue;
+      const block = document.createElement('div');
+      block.className = 'order-list';
+      block.dataset.role = role;
+      const title = document.createElement('h3');
+      title.textContent = ORDER_TITLES[role];
+      block.appendChild(title);
+      const ol = document.createElement('ol');
+      list.forEach((item, index) => {
+        const li = document.createElement('li');
+        const line = document.createElement('div');
+        line.className = 'order-line';
+        for (const [by, glyph, word, edge] of [[-1, '\u2191', 'up', 0], [1, '\u2193', 'down', list.length - 1]]) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'secondary';
+          button.textContent = glyph;
+          button.dataset.order = role + ':' + index + ':' + word;
+          button.setAttribute('aria-label', 'Move ' + item.name + ' ' + word);
+          button.disabled = index === edge;
+          button.addEventListener('click', () => moveInOrder(role, index, by));
+          line.appendChild(button);
+        }
+        const name = document.createElement('span');
+        name.className = 'order-name';
+        name.textContent = item.name;
+        line.appendChild(name);
+        const label = roleByName.get(item.name)?.label;
+        if (label) {
+          const words = document.createElement('span');
+          words.className = 'order-label';
+          words.textContent = label;
+          line.appendChild(words);
+        }
+        li.appendChild(line);
+        ol.appendChild(li);
+      });
+      block.appendChild(ol);
+      orderLists.appendChild(block);
     }
   }
 
@@ -2011,6 +2135,14 @@
     searchTimer = setTimeout(renderTable, PREVIEW_PAUSE);
   });
   roleFilterSelect.addEventListener('change', renderTable);
+  // The row order is the reader's habit, not the experiment's, so it is remembered in the browser
+  // and never exported. Storage can be refused (a file:// page, a private window); then it is not.
+  const ROW_ORDER_KEY = 'fmu-to-wasm:configurator-row-order';
+  try { rowOrderSelect.value = localStorage.getItem(ROW_ORDER_KEY) === 'name' ? 'name' : ''; } catch {}
+  rowOrderSelect.addEventListener('change', () => {
+    try { localStorage.setItem(ROW_ORDER_KEY, rowOrderSelect.value); } catch {}
+    renderTable();
+  });
   for (const input of [modelIdInput, experimentIdInput, experimentNameInput, experimentDescriptionInput,
                        stopTimeInput, stepSizeInput, intervalsPerSecondInput, timeUnitInput, timeFactorInput]) {
     input.addEventListener('input', schedulePreview);
