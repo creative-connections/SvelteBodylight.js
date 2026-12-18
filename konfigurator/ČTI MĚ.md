@@ -27,8 +27,8 @@ Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez př
 | Lorenzův atraktor | `metadata/lorenz.json` | 9 |
 | Normální krevní oběh | `metadata/normal-circulation.json` | 657 |
 | Normální oběh (z OPM diagramu) | `metadata/normal-circulation-opm.json` | 225 |
-| Respirace s mrtvým prostorem a chemoreflexem | `metadata/respiration-chemoreflex.json` | 952 |
-| Mechanika dýchání a nerovnoměrná plíce | `metadata/respiration-mechanics.json` | 915 |
+| Respirace s mrtvým prostorem a chemoreflexem | `metadata/respiration-chemoreflex.json` | 955 |
+| Mechanika dýchání a nerovnoměrná plíce | `metadata/respiration-mechanics.json` | 923 |
 | Vytápění místnosti | `metadata/room-heating.json` | 9 |
 | Vytápění místnosti (varianta) | `metadata/room-heating-variant.json` | 9 |
 | Samoobslužná myčka (OPM, kvalitativní) | `metadata/self-service-car-wash.json` | 54 |
