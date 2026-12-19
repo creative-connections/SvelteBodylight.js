@@ -2,7 +2,7 @@
   "fmiVersion": "2.0",
   "modelName": "RespirationModeling.ChemicalsPokusy.Tests.TestSimpleRespirationChemoReflex_v4",
   "modelIdentifier": "RespirationModeling_ChemicalsPokusy_Tests_TestSimpleRespirationChemoReflex_0v4",
-  "guid": "{609336c3-8d80-4789-a0b6-6c8849027244}",
+  "guid": "{5de1a461-8c9c-49e4-a711-cd284788606f}",
   "generationTool": "Dymola Version 2025x Refresh 1, 2025-04-11 (Co-simulation using Cvode)",
   "solverTolerance": 1e-7,
   "variables": [
@@ -578,7 +578,7 @@
     {
       "name": "VI_BTPS_input.y",
       "description": "Connector of Real output signal",
-      "valueReference": 1174405376,
+      "valueReference": 1174405370,
       "causality": "local",
       "variability": "discrete",
       "type": "real",
@@ -813,7 +813,7 @@
     {
       "name": "simpleRespiration_v4.CO2alv_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -860,7 +860,7 @@
     {
       "name": "simpleRespiration_v4.CO2alv_1.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276289,
+      "valueReference": 1711276283,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -884,7 +884,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -908,7 +908,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405378,
+      "valueReference": 1174405372,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -931,7 +931,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -955,7 +955,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405379,
+      "valueReference": 1174405373,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1050,7 +1050,7 @@
     {
       "name": "simpleRespiration_v4.CO2c_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1098,7 +1098,7 @@
     {
       "name": "simpleRespiration_v4.CO2c_1.concentration",
       "description": "Concentration",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1191,7 +1191,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePump.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1215,7 +1215,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePump.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1711276292,
+      "valueReference": 1711276286,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1261,7 +1261,7 @@
     },
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_1.soluteFlow",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1284,7 +1284,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_1.q",
       "description": "Current solute flow",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1307,7 +1307,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1331,7 +1331,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1452,7 +1452,7 @@
     {
       "name": "simpleRespiration_v4.CO2ven.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1499,7 +1499,7 @@
     {
       "name": "simpleRespiration_v4.CO2ven.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276294,
+      "valueReference": 1711276288,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1523,7 +1523,7 @@
     {
       "name": "simpleRespiration_v4.CO2v.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1571,7 +1571,7 @@
     {
       "name": "simpleRespiration_v4.CO2v.concentration",
       "description": "Concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1595,7 +1595,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1619,7 +1619,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405383,
+      "valueReference": 1174405377,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1642,7 +1642,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1666,7 +1666,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405384,
+      "valueReference": 1174405378,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1859,7 +1859,7 @@
     {
       "name": "simpleRespiration_v4.O2alv_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1906,7 +1906,7 @@
     {
       "name": "simpleRespiration_v4.O2alv_1.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276297,
+      "valueReference": 1711276291,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1930,7 +1930,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1954,7 +1954,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405386,
+      "valueReference": 1174405380,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -1977,7 +1977,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2001,7 +2001,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405387,
+      "valueReference": 1174405381,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2096,7 +2096,7 @@
     {
       "name": "simpleRespiration_v4.O2c_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2144,7 +2144,7 @@
     {
       "name": "simpleRespiration_v4.O2c_1.concentration",
       "description": "Concentration",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2191,7 +2191,7 @@
     },
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_1.soluteFlow",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2214,7 +2214,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_1.q",
       "description": "Current solute flow",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2237,7 +2237,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2261,7 +2261,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405389,
+      "valueReference": 1174405383,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2353,7 +2353,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOut1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2498,7 +2498,7 @@
     {
       "name": "simpleRespiration_v4.O2ven.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2545,7 +2545,7 @@
     {
       "name": "simpleRespiration_v4.O2ven.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276302,
+      "valueReference": 1711276296,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2569,7 +2569,7 @@
     {
       "name": "simpleRespiration_v4.O2v.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2617,7 +2617,7 @@
     {
       "name": "simpleRespiration_v4.O2v.concentration",
       "description": "Concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2641,7 +2641,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2665,7 +2665,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405391,
+      "valueReference": 1174405385,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2688,7 +2688,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2712,7 +2712,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405392,
+      "valueReference": 1174405386,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2807,7 +2807,7 @@
     {
       "name": "simpleRespiration_v4.Shunts.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2831,7 +2831,7 @@
     {
       "name": "simpleRespiration_v4.Shunts.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405393,
+      "valueReference": 1174405387,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2854,7 +2854,7 @@
     {
       "name": "simpleRespiration_v4.Shunts.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2878,7 +2878,7 @@
     {
       "name": "simpleRespiration_v4.Shunts.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405394,
+      "valueReference": 1174405388,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2973,7 +2973,7 @@
     {
       "name": "simpleRespiration_v4.Shunts1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -2997,7 +2997,7 @@
     {
       "name": "simpleRespiration_v4.Shunts1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405395,
+      "valueReference": 1174405389,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3020,7 +3020,7 @@
     {
       "name": "simpleRespiration_v4.Shunts1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3044,7 +3044,7 @@
     {
       "name": "simpleRespiration_v4.Shunts1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405396,
+      "valueReference": 1174405390,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3336,7 +3336,7 @@
     {
       "name": "simpleRespiration_v4.CO2art.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3383,7 +3383,7 @@
     {
       "name": "simpleRespiration_v4.CO2art.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276309,
+      "valueReference": 1711276303,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3407,7 +3407,7 @@
     {
       "name": "simpleRespiration_v4.Qart.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3431,7 +3431,7 @@
     {
       "name": "simpleRespiration_v4.Qart.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405398,
+      "valueReference": 1174405392,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3454,7 +3454,7 @@
     {
       "name": "simpleRespiration_v4.Qart.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3478,7 +3478,7 @@
     {
       "name": "simpleRespiration_v4.Qart.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405399,
+      "valueReference": 1174405393,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3573,7 +3573,7 @@
     {
       "name": "simpleRespiration_v4.CO2a.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3621,7 +3621,7 @@
     {
       "name": "simpleRespiration_v4.CO2a.concentration",
       "description": "Concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3743,7 +3743,7 @@
     {
       "name": "simpleRespiration_v4.O2art.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3790,7 +3790,7 @@
     {
       "name": "simpleRespiration_v4.O2art.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276312,
+      "valueReference": 1711276306,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3814,7 +3814,7 @@
     {
       "name": "simpleRespiration_v4.O2a.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3862,7 +3862,7 @@
     {
       "name": "simpleRespiration_v4.O2a.concentration",
       "description": "Concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3886,7 +3886,7 @@
     {
       "name": "simpleRespiration_v4.Qart1.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3910,7 +3910,7 @@
     {
       "name": "simpleRespiration_v4.Qart1.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405401,
+      "valueReference": 1174405395,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3933,7 +3933,7 @@
     {
       "name": "simpleRespiration_v4.Qart1.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -3957,7 +3957,7 @@
     {
       "name": "simpleRespiration_v4.Qart1.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405402,
+      "valueReference": 1174405396,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4173,7 +4173,7 @@
     {
       "name": "simpleRespiration_v4.VI_BTPS",
       "description": "total inspired minute ventilation in BTPS, the controlled variable",
-      "valueReference": 1174405403,
+      "valueReference": 1174405397,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4221,7 +4221,7 @@
     {
       "name": "simpleRespiration_v4.VAi_BTPS",
       "description": "inspired alveolar ventilation in BTPS, VI_BTPS - VD_BTPS",
-      "valueReference": 1174405404,
+      "valueReference": 1174405398,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4245,7 +4245,7 @@
     {
       "name": "simpleRespiration_v4.VE_BTPS",
       "description": "expired minute ventilation in BTPS, VAe_BTPS + VD_BTPS",
-      "valueReference": 1711276317,
+      "valueReference": 1711276311,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4322,7 +4322,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.pCO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405406,
+      "valueReference": 1174405400,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4355,7 +4355,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4366,7 +4366,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405407,
+      "valueReference": 1174405401,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4377,7 +4377,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.feedback.y",
-      "valueReference": 1174405406,
+      "valueReference": 1174405400,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4428,7 +4428,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.to_Pa.y",
       "description": "Output signal connector",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4439,7 +4439,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctCO2content.pCO2",
       "description": "pCO2 in Pa",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4467,7 +4467,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bloodctCO2content.pH",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4498,7 +4498,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctCO2content.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4527,7 +4527,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctCO2content.ctCO2",
       "description": "total blood CO2 concentration (in mmol/l)",
-      "valueReference": 1174405407,
+      "valueReference": 1174405401,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4551,7 +4551,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctCO2content.cHCO3",
       "description": "plasma HCO3 concentration (in mmol/l)",
-      "valueReference": 1711276366,
+      "valueReference": 1711276360,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4575,7 +4575,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctCO2content.cdCO2p",
       "description": "plasma CO2 dissolved concentration (in mmol/l)",
-      "valueReference": 1711276327,
+      "valueReference": 1711276321,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4598,7 +4598,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.pH",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4628,7 +4628,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.pCO2",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4656,7 +4656,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.pO2",
-      "valueReference": 1174405453,
+      "valueReference": 1174405447,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4684,7 +4684,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.sO2",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4712,7 +4712,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.totalO2",
-      "valueReference": 1174405408,
+      "valueReference": 1174405402,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4736,7 +4736,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.cdO2p",
       "description": "dissolved O2 concentration in plasma",
-      "valueReference": 1711276328,
+      "valueReference": 1711276322,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4760,7 +4760,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bloodctO2content.ceHb",
       "description": "effective concentration of hemoglobin",
-      "valueReference": 1711276329,
+      "valueReference": 1711276323,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4784,7 +4784,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4813,7 +4813,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.pH",
       "description": "plasma pH at given temperature",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4867,7 +4867,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.vanSlykeEquation.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4896,7 +4896,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.vanSlykeEquation.pH",
       "description": "pH at given temperature",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4927,7 +4927,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.vanSlykeEquation.BEox",
       "description": "Base Excess (in fully oxygenated blood) in mmol/l",
-      "valueReference": 1174405411,
+      "valueReference": 1174405405,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4950,7 +4950,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.vanSlykeEquation.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -4979,7 +4979,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5061,7 +5061,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.integrator.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405413,
+      "valueReference": 1174405407,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5105,7 +5105,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405411,
+      "valueReference": 1174405405,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5115,7 +5115,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.bEINV_by_integration.feedback.y",
-      "valueReference": 1174405413,
+      "valueReference": 1174405407,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5179,7 +5179,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.pO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405414,
+      "valueReference": 1174405408,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5212,7 +5212,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5223,7 +5223,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405408,
+      "valueReference": 1174405402,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5233,7 +5233,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.feedback1.y",
-      "valueReference": 1174405414,
+      "valueReference": 1174405408,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5284,7 +5284,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.to_Pa1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405453,
+      "valueReference": 1174405447,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5294,7 +5294,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.ctO2",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5317,7 +5317,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.ctCO2",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5362,7 +5362,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.cdCO2",
-      "valueReference": 1711276327,
+      "valueReference": 1711276321,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5385,7 +5385,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.cdO2",
-      "valueReference": 1711276328,
+      "valueReference": 1711276322,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5409,7 +5409,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.ceHb",
       "description": "effiective concentration of hemoglobin (mmol/l)",
-      "valueReference": 1711276329,
+      "valueReference": 1711276323,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5432,7 +5432,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.sO2",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5461,7 +5461,7 @@
     {
       "name": "simpleRespiration_v4.Arterial.cHCO3",
       "description": "outgoing concentration of HCO3",
-      "valueReference": 1711276366,
+      "valueReference": 1711276360,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5484,7 +5484,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.pH",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5514,7 +5514,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.pCO2",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5542,7 +5542,7 @@
     },
     {
       "name": "simpleRespiration_v4.Arterial.pO2",
-      "valueReference": 1174405453,
+      "valueReference": 1174405447,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5624,7 +5624,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.pCO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405418,
+      "valueReference": 1174405412,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5657,7 +5657,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5668,7 +5668,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405419,
+      "valueReference": 1174405413,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5679,7 +5679,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.feedback.y",
-      "valueReference": 1174405418,
+      "valueReference": 1174405412,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5730,7 +5730,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.to_Pa.y",
       "description": "Output signal connector",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5741,7 +5741,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctCO2content.pCO2",
       "description": "pCO2 in Pa",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5769,7 +5769,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctCO2content.pH",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5800,7 +5800,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctCO2content.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405424,
+      "valueReference": 1174405418,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5829,7 +5829,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctCO2content.ctCO2",
       "description": "total blood CO2 concentration (in mmol/l)",
-      "valueReference": 1174405419,
+      "valueReference": 1174405413,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5853,7 +5853,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctCO2content.cHCO3",
       "description": "plasma HCO3 concentration (in mmol/l)",
-      "valueReference": 1711276370,
+      "valueReference": 1711276364,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5877,7 +5877,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctCO2content.cdCO2p",
       "description": "plasma CO2 dissolved concentration (in mmol/l)",
-      "valueReference": 1711276339,
+      "valueReference": 1711276333,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5900,7 +5900,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.pH",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5930,7 +5930,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.pCO2",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5958,7 +5958,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.pO2",
-      "valueReference": 1174405457,
+      "valueReference": 1174405451,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -5986,7 +5986,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.sO2",
-      "valueReference": 1174405424,
+      "valueReference": 1174405418,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6014,7 +6014,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.totalO2",
-      "valueReference": 1174405420,
+      "valueReference": 1174405414,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6038,7 +6038,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.cdO2p",
       "description": "dissolved O2 concentration in plasma",
-      "valueReference": 1711276340,
+      "valueReference": 1711276334,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6062,7 +6062,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bloodctO2content.ceHb",
       "description": "effective concentration of hemoglobin",
-      "valueReference": 1711276341,
+      "valueReference": 1711276335,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6086,7 +6086,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6115,7 +6115,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.pH",
       "description": "plasma pH at given temperature",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6169,7 +6169,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.vanSlykeEquation.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6198,7 +6198,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.vanSlykeEquation.pH",
       "description": "pH at given temperature",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6229,7 +6229,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.vanSlykeEquation.BEox",
       "description": "Base Excess (in fully oxygenated blood) in mmol/l",
-      "valueReference": 1174405423,
+      "valueReference": 1174405417,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6252,7 +6252,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.vanSlykeEquation.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405424,
+      "valueReference": 1174405418,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6281,7 +6281,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405424,
+      "valueReference": 1174405418,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6363,7 +6363,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.integrator.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405425,
+      "valueReference": 1174405419,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6407,7 +6407,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405423,
+      "valueReference": 1174405417,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6417,7 +6417,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.bEINV_by_integration.feedback.y",
-      "valueReference": 1174405425,
+      "valueReference": 1174405419,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6481,7 +6481,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.pO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405426,
+      "valueReference": 1174405420,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6514,7 +6514,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6525,7 +6525,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405420,
+      "valueReference": 1174405414,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6535,7 +6535,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.feedback1.y",
-      "valueReference": 1174405426,
+      "valueReference": 1174405420,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6586,7 +6586,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.to_Pa1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405457,
+      "valueReference": 1174405451,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6596,7 +6596,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.ctO2",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6619,7 +6619,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.ctCO2",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6664,7 +6664,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.cdCO2",
-      "valueReference": 1711276339,
+      "valueReference": 1711276333,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6687,7 +6687,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.cdO2",
-      "valueReference": 1711276340,
+      "valueReference": 1711276334,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6711,7 +6711,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.ceHb",
       "description": "effiective concentration of hemoglobin (mmol/l)",
-      "valueReference": 1711276341,
+      "valueReference": 1711276335,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6734,7 +6734,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.sO2",
-      "valueReference": 1174405424,
+      "valueReference": 1174405418,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6763,7 +6763,7 @@
     {
       "name": "simpleRespiration_v4.MixedVenous.cHCO3",
       "description": "outgoing concentration of HCO3",
-      "valueReference": 1711276370,
+      "valueReference": 1711276364,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6786,7 +6786,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.pH",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6816,7 +6816,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.pCO2",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6844,7 +6844,7 @@
     },
     {
       "name": "simpleRespiration_v4.MixedVenous.pO2",
-      "valueReference": 1174405457,
+      "valueReference": 1174405451,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6873,7 +6873,7 @@
     {
       "name": "simpleRespiration_v4.VAe_BTPS",
       "description": "expired alveolar ventilation in BTPS",
-      "valueReference": 1711276342,
+      "valueReference": 1711276336,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6897,7 +6897,7 @@
     {
       "name": "simpleRespiration_v4.ctO2c",
       "description": "O2 concentration at the end of the alveolar capillary",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6921,7 +6921,7 @@
     {
       "name": "simpleRespiration_v4.ctCO2c",
       "description": "CO2 concentration at the end of the alveolar capillary",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6945,7 +6945,7 @@
     {
       "name": "simpleRespiration_v4.ctO2pv",
       "description": "Pulmonary venous O2 concentration (both units mixed, before the shunt)",
-      "valueReference": 1174405433,
+      "valueReference": 1174405427,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6969,7 +6969,7 @@
     {
       "name": "simpleRespiration_v4.ctCO2pv",
       "description": "Pulmonary venous CO2 concentration (both units mixed, before the shunt)",
-      "valueReference": 1174405434,
+      "valueReference": 1174405428,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -6993,7 +6993,7 @@
     {
       "name": "simpleRespiration_v4.pvMixO2.ct1",
       "description": "Content leaving unit 1",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7017,7 +7017,7 @@
     {
       "name": "simpleRespiration_v4.pvMixO2.ct2",
       "description": "Content leaving unit 2",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7070,7 +7070,7 @@
     {
       "name": "simpleRespiration_v4.pvMixO2.ct",
       "description": "Mixed content",
-      "valueReference": 1174405433,
+      "valueReference": 1174405427,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7094,7 +7094,7 @@
     {
       "name": "simpleRespiration_v4.pvMixCO2.ct1",
       "description": "Content leaving unit 1",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7118,7 +7118,7 @@
     {
       "name": "simpleRespiration_v4.pvMixCO2.ct2",
       "description": "Content leaving unit 2",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7171,7 +7171,7 @@
     {
       "name": "simpleRespiration_v4.pvMixCO2.ct",
       "description": "Mixed content",
-      "valueReference": 1174405434,
+      "valueReference": 1174405428,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7248,7 +7248,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.pCO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405437,
+      "valueReference": 1174405431,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7281,7 +7281,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405434,
+      "valueReference": 1174405428,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7292,7 +7292,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405438,
+      "valueReference": 1174405432,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7303,7 +7303,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.feedback.y",
-      "valueReference": 1174405437,
+      "valueReference": 1174405431,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7354,7 +7354,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.to_Pa.y",
       "description": "Output signal connector",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7365,7 +7365,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctCO2content.pCO2",
       "description": "pCO2 in Pa",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7393,7 +7393,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctCO2content.pH",
-      "valueReference": 1174405441,
+      "valueReference": 1174405435,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7424,7 +7424,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctCO2content.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405443,
+      "valueReference": 1174405437,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7453,7 +7453,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctCO2content.ctCO2",
       "description": "total blood CO2 concentration (in mmol/l)",
-      "valueReference": 1174405438,
+      "valueReference": 1174405432,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7477,7 +7477,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctCO2content.cHCO3",
       "description": "plasma HCO3 concentration (in mmol/l)",
-      "valueReference": 1711276362,
+      "valueReference": 1711276356,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7501,7 +7501,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctCO2content.cdCO2p",
       "description": "plasma CO2 dissolved concentration (in mmol/l)",
-      "valueReference": 1711276358,
+      "valueReference": 1711276352,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7524,7 +7524,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.pH",
-      "valueReference": 1174405441,
+      "valueReference": 1174405435,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7554,7 +7554,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.pCO2",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7582,7 +7582,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.pO2",
-      "valueReference": 1174405449,
+      "valueReference": 1174405443,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7610,7 +7610,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.sO2",
-      "valueReference": 1174405443,
+      "valueReference": 1174405437,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7638,7 +7638,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.totalO2",
-      "valueReference": 1174405439,
+      "valueReference": 1174405433,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7662,7 +7662,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.cdO2p",
       "description": "dissolved O2 concentration in plasma",
-      "valueReference": 1711276359,
+      "valueReference": 1711276353,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7686,7 +7686,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bloodctO2content.ceHb",
       "description": "effective concentration of hemoglobin",
-      "valueReference": 1711276360,
+      "valueReference": 1711276354,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7710,7 +7710,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7739,7 +7739,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.pH",
       "description": "plasma pH at given temperature",
-      "valueReference": 1174405441,
+      "valueReference": 1174405435,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7793,7 +7793,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.vanSlykeEquation.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7822,7 +7822,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.vanSlykeEquation.pH",
       "description": "pH at given temperature",
-      "valueReference": 1174405441,
+      "valueReference": 1174405435,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7853,7 +7853,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.vanSlykeEquation.BEox",
       "description": "Base Excess (in fully oxygenated blood) in mmol/l",
-      "valueReference": 1174405442,
+      "valueReference": 1174405436,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7876,7 +7876,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.vanSlykeEquation.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405443,
+      "valueReference": 1174405437,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7905,7 +7905,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405443,
+      "valueReference": 1174405437,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -7987,7 +7987,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.integrator.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405444,
+      "valueReference": 1174405438,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8031,7 +8031,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405442,
+      "valueReference": 1174405436,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8041,7 +8041,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.bEINV_by_integration.feedback.y",
-      "valueReference": 1174405444,
+      "valueReference": 1174405438,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8105,7 +8105,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.pO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405445,
+      "valueReference": 1174405439,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8138,7 +8138,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405433,
+      "valueReference": 1174405427,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8149,7 +8149,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405439,
+      "valueReference": 1174405433,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8159,7 +8159,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.feedback1.y",
-      "valueReference": 1174405445,
+      "valueReference": 1174405439,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8210,7 +8210,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.to_Pa1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405449,
+      "valueReference": 1174405443,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8220,7 +8220,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.ctO2",
-      "valueReference": 1174405433,
+      "valueReference": 1174405427,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8243,7 +8243,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.ctCO2",
-      "valueReference": 1174405434,
+      "valueReference": 1174405428,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8288,7 +8288,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.cdCO2",
-      "valueReference": 1711276358,
+      "valueReference": 1711276352,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8311,7 +8311,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.cdO2",
-      "valueReference": 1711276359,
+      "valueReference": 1711276353,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8335,7 +8335,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.ceHb",
       "description": "effiective concentration of hemoglobin (mmol/l)",
-      "valueReference": 1711276360,
+      "valueReference": 1711276354,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8358,7 +8358,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.sO2",
-      "valueReference": 1174405443,
+      "valueReference": 1174405437,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8387,7 +8387,7 @@
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.cHCO3",
       "description": "outgoing concentration of HCO3",
-      "valueReference": 1711276362,
+      "valueReference": 1711276356,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8410,7 +8410,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.pH",
-      "valueReference": 1174405441,
+      "valueReference": 1174405435,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8440,7 +8440,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.pCO2",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8468,7 +8468,7 @@
     },
     {
       "name": "simpleRespiration_v4.PulmonaryVenous.pO2",
-      "valueReference": 1174405449,
+      "valueReference": 1174405443,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8497,7 +8497,7 @@
     {
       "name": "simpleRespiration_v4.sO2pv",
       "description": "Pulmonary venous hemoglobin oxygen saturation",
-      "valueReference": 1174405443,
+      "valueReference": 1174405437,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8526,7 +8526,7 @@
     {
       "name": "simpleRespiration_v4.PO2pv",
       "description": "Pulmonary venous PO2",
-      "valueReference": 1174405449,
+      "valueReference": 1174405443,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8555,7 +8555,7 @@
     {
       "name": "simpleRespiration_v4.PCO2pv",
       "description": "Pulmonary venous PCO2",
-      "valueReference": 1174405440,
+      "valueReference": 1174405434,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8584,7 +8584,7 @@
     {
       "name": "simpleRespiration_v4.pHpv",
       "description": "Pulmonary venous pH",
-      "valueReference": 1174405441,
+      "valueReference": 1174405435,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8615,7 +8615,7 @@
     {
       "name": "simpleRespiration_v4.HCO3pv",
       "description": "Pulmonary venous bicarbonate concentration",
-      "valueReference": 1711276362,
+      "valueReference": 1711276356,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8639,7 +8639,7 @@
     {
       "name": "simpleRespiration_v4.ctO2a",
       "description": "Arterial O2 concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8663,7 +8663,7 @@
     {
       "name": "simpleRespiration_v4.ctCO2a",
       "description": "Arterial CO2 concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8687,7 +8687,7 @@
     {
       "name": "simpleRespiration_v4.sO2a",
       "description": "Arterial hemoglobin oxygen saturation",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8716,7 +8716,7 @@
     {
       "name": "simpleRespiration_v4.PO2a",
       "description": "Arterial PO2",
-      "valueReference": 1174405453,
+      "valueReference": 1174405447,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8745,7 +8745,7 @@
     {
       "name": "simpleRespiration_v4.PCO2a",
       "description": "Arterial PCO2",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8774,7 +8774,7 @@
     {
       "name": "simpleRespiration_v4.pHa",
       "description": "Arterial pH",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8805,7 +8805,7 @@
     {
       "name": "simpleRespiration_v4.HCO3a",
       "description": "Arterial bicarbonate concentration",
-      "valueReference": 1711276366,
+      "valueReference": 1711276360,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8829,7 +8829,7 @@
     {
       "name": "simpleRespiration_v4.ctO2v",
       "description": "Mixed venous O2 concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8853,7 +8853,7 @@
     {
       "name": "simpleRespiration_v4.ctCO2v",
       "description": "Mixed venous CO2 concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8877,7 +8877,7 @@
     {
       "name": "simpleRespiration_v4.sO2v",
       "description": "Mixed venous hemoglobin oxygen saturation",
-      "valueReference": 1174405424,
+      "valueReference": 1174405418,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8906,7 +8906,7 @@
     {
       "name": "simpleRespiration_v4.PO2v",
       "description": "Mixed venous PO2",
-      "valueReference": 1174405457,
+      "valueReference": 1174405451,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8935,7 +8935,7 @@
     {
       "name": "simpleRespiration_v4.PCOv",
       "description": "Mixed venous PCO2",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8964,7 +8964,7 @@
     {
       "name": "simpleRespiration_v4.pHv",
       "description": "Mixed venous pH",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -8995,7 +8995,7 @@
     {
       "name": "simpleRespiration_v4.HCO3v",
       "description": "Mixed venous bicarbonate concentration",
-      "valueReference": 1711276370,
+      "valueReference": 1711276364,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9117,7 +9117,7 @@
     {
       "name": "simpleRespiration_v4.CO2alv_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9164,7 +9164,7 @@
     {
       "name": "simpleRespiration_v4.CO2alv_2.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276371,
+      "valueReference": 1711276365,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9286,7 +9286,7 @@
     {
       "name": "simpleRespiration_v4.O2alv_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9333,7 +9333,7 @@
     {
       "name": "simpleRespiration_v4.O2alv_2.internalHeat",
       "description": "Internal heat energy = enthalpy*amountOfSubstance",
-      "valueReference": 1711276372,
+      "valueReference": 1711276366,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9357,7 +9357,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9381,7 +9381,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_2.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405461,
+      "valueReference": 1174405455,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9404,7 +9404,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405456,
+      "valueReference": 1174405450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9428,7 +9428,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamCO2_2.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405462,
+      "valueReference": 1174405456,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9523,7 +9523,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9547,7 +9547,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_2.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405463,
+      "valueReference": 1174405457,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9570,7 +9570,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405455,
+      "valueReference": 1174405449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9594,7 +9594,7 @@
     {
       "name": "simpleRespiration_v4.VenousStreamO2_2.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405464,
+      "valueReference": 1174405458,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9788,7 +9788,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405452,
+      "valueReference": 1174405446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9812,7 +9812,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_2.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405465,
+      "valueReference": 1174405459,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9835,7 +9835,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9859,7 +9859,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamCO2_2.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405466,
+      "valueReference": 1174405460,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9954,7 +9954,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405451,
+      "valueReference": 1174405445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -9978,7 +9978,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_2.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405467,
+      "valueReference": 1174405461,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10001,7 +10001,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10025,7 +10025,7 @@
     {
       "name": "simpleRespiration_v4.AlveolarStreamO2_2.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405468,
+      "valueReference": 1174405462,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10143,7 +10143,7 @@
     },
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_2.soluteFlow",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10166,7 +10166,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_2.q",
       "description": "Current solute flow",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10189,7 +10189,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10213,7 +10213,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpOutCO2_2.q_in.q",
       "description": "Solute flow",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10259,7 +10259,7 @@
     },
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_2.soluteFlow",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10282,7 +10282,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_2.q",
       "description": "Current solute flow",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10305,7 +10305,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_2.q_out.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10329,7 +10329,7 @@
     {
       "name": "simpleRespiration_v4.unlimitedSolutePumpO2_2.q_out.q",
       "description": "Solute flow",
-      "valueReference": 1174405471,
+      "valueReference": 1174405465,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10382,7 +10382,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.dPacCO2",
       "description": "alveolo-capillary PCO2 difference",
-      "valueReference": 1711276384,
+      "valueReference": 1711276378,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10410,7 +10410,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.VAi_BTPS",
-      "valueReference": 1174405473,
+      "valueReference": 1174405467,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10433,7 +10433,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.VO2",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10455,7 +10455,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.VCO2",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10477,7 +10477,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.VAe_BTPS1",
-      "valueReference": 1711276386,
+      "valueReference": 1711276380,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10530,7 +10530,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.dPacCO2",
       "description": "alveolo-capillary PCO2 difference",
-      "valueReference": 1711276387,
+      "valueReference": 1711276381,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10558,7 +10558,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VAi_BTPS",
-      "valueReference": 1174405473,
+      "valueReference": 1174405467,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10633,7 +10633,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.pAO2",
-      "valueReference": 1174405490,
+      "valueReference": 1174405484,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10661,7 +10661,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.pACO2",
-      "valueReference": 1174405491,
+      "valueReference": 1174405485,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10689,7 +10689,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VAe_BTPS",
-      "valueReference": 1711276386,
+      "valueReference": 1711276380,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10740,7 +10740,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VO2_STPD",
-      "valueReference": 1174405476,
+      "valueReference": 1174405470,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10763,7 +10763,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VCO2_STPD",
-      "valueReference": 1174405477,
+      "valueReference": 1174405471,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10786,7 +10786,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VAi_STPD",
-      "valueReference": 1174405478,
+      "valueReference": 1174405472,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10809,7 +10809,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VO2i_STPD",
-      "valueReference": 1174405479,
+      "valueReference": 1174405473,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10832,7 +10832,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VCO2i_STPD",
-      "valueReference": 1174405480,
+      "valueReference": 1174405474,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10855,7 +10855,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VAe_STPD",
-      "valueReference": 1174405481,
+      "valueReference": 1174405475,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10878,7 +10878,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VO2e_STPD",
-      "valueReference": 1174405482,
+      "valueReference": 1174405476,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10901,7 +10901,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.VCO2e_STPD",
-      "valueReference": 1174405483,
+      "valueReference": 1174405477,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10924,7 +10924,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.FACO2dry",
-      "valueReference": 1174405484,
+      "valueReference": 1174405478,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -10952,7 +10952,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.FAO2dry",
-      "valueReference": 1174405485,
+      "valueReference": 1174405479,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11068,7 +11068,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.O2M",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11090,7 +11090,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alveolarUnit.CO2M",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11168,7 +11168,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PAO2",
-      "valueReference": 1174405490,
+      "valueReference": 1174405484,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11196,7 +11196,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PACO2",
-      "valueReference": 1174405491,
+      "valueReference": 1174405485,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11224,7 +11224,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PcO2",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11252,7 +11252,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PcCO2",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11280,7 +11280,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.VO2",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11302,7 +11302,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.VCO2",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11379,7 +11379,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11390,7 +11390,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405491,
+      "valueReference": 1174405485,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11400,7 +11400,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback.y",
-      "valueReference": 1174405486,
+      "valueReference": 1174405480,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11439,7 +11439,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain.u",
       "description": "Input signal connector",
-      "valueReference": 1174405487,
+      "valueReference": 1174405481,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11450,7 +11450,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain.y",
       "description": "Output signal connector",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11461,7 +11461,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405490,
+      "valueReference": 1174405484,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11472,7 +11472,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11482,7 +11482,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback1.y",
-      "valueReference": 1174405488,
+      "valueReference": 1174405482,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11521,7 +11521,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain1.u",
       "description": "Input signal connector",
-      "valueReference": 1174405489,
+      "valueReference": 1174405483,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11532,7 +11532,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11601,7 +11601,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback2.u1",
       "description": "Commanded input",
-      "valueReference": 1174405488,
+      "valueReference": 1174405482,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11622,7 +11622,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback2.y",
-      "valueReference": 1174405489,
+      "valueReference": 1174405483,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11692,7 +11692,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback3.u1",
       "description": "Commanded input",
-      "valueReference": 1174405486,
+      "valueReference": 1174405480,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11713,7 +11713,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback3.y",
-      "valueReference": 1174405487,
+      "valueReference": 1174405481,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11724,7 +11724,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.PO2c",
       "description": "end capillary PO2",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11753,7 +11753,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.PCO2c",
       "description": "end capillary PCO2",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11781,7 +11781,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.VAi_BTPS",
-      "valueReference": 1174405473,
+      "valueReference": 1174405467,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11804,7 +11804,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.VO2",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11826,7 +11826,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.VCO2",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11848,7 +11848,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.VAe_BTPS1",
-      "valueReference": 1711276386,
+      "valueReference": 1711276380,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11872,7 +11872,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.PAO2",
       "description": "alveolar PAO2",
-      "valueReference": 1174405490,
+      "valueReference": 1174405484,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11901,7 +11901,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.alveolarPart_AlveolarCapillary.PACO2",
       "description": "Alveolar PACO2",
-      "valueReference": 1174405491,
+      "valueReference": 1174405485,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11930,7 +11930,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.rER_calculation.VCO2",
       "description": "VCO2 (molar flow rate)",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11953,7 +11953,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.rER_calculation.VO2",
       "description": "VO2 (molar flow rate)",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -11976,7 +11976,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.rER_calculation.RER",
       "description": "Respiratory exchange ratio",
-      "valueReference": 1711276417,
+      "valueReference": 1711276411,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12058,7 +12058,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.pCO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405492,
+      "valueReference": 1174405486,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12091,7 +12091,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12102,7 +12102,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405493,
+      "valueReference": 1174405487,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12113,7 +12113,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.feedback.y",
-      "valueReference": 1174405492,
+      "valueReference": 1174405486,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12164,7 +12164,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.to_Pa.y",
       "description": "Output signal connector",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12175,7 +12175,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctCO2content.pCO2",
       "description": "pCO2 in Pa",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12203,7 +12203,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctCO2content.pH",
-      "valueReference": 1174405496,
+      "valueReference": 1174405490,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12234,7 +12234,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctCO2content.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405498,
+      "valueReference": 1174405492,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12263,7 +12263,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctCO2content.ctCO2",
       "description": "total blood CO2 concentration (in mmol/l)",
-      "valueReference": 1174405493,
+      "valueReference": 1174405487,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12287,7 +12287,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctCO2content.cHCO3",
       "description": "plasma HCO3 concentration (in mmol/l)",
-      "valueReference": 1711276416,
+      "valueReference": 1711276410,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12311,7 +12311,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctCO2content.cdCO2p",
       "description": "plasma CO2 dissolved concentration (in mmol/l)",
-      "valueReference": 1711276413,
+      "valueReference": 1711276407,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12334,7 +12334,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.pH",
-      "valueReference": 1174405496,
+      "valueReference": 1174405490,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12364,7 +12364,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.pCO2",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12392,7 +12392,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.pO2",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12420,7 +12420,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.sO2",
-      "valueReference": 1174405498,
+      "valueReference": 1174405492,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12448,7 +12448,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.totalO2",
-      "valueReference": 1174405494,
+      "valueReference": 1174405488,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12472,7 +12472,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.cdO2p",
       "description": "dissolved O2 concentration in plasma",
-      "valueReference": 1711276414,
+      "valueReference": 1711276408,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12496,7 +12496,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bloodctO2content.ceHb",
       "description": "effective concentration of hemoglobin",
-      "valueReference": 1711276415,
+      "valueReference": 1711276409,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12520,7 +12520,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12549,7 +12549,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.pH",
       "description": "plasma pH at given temperature",
-      "valueReference": 1174405496,
+      "valueReference": 1174405490,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12603,7 +12603,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12632,7 +12632,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.pH",
       "description": "pH at given temperature",
-      "valueReference": 1174405496,
+      "valueReference": 1174405490,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12663,7 +12663,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.BEox",
       "description": "Base Excess (in fully oxygenated blood) in mmol/l",
-      "valueReference": 1174405497,
+      "valueReference": 1174405491,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12686,7 +12686,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405498,
+      "valueReference": 1174405492,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12715,7 +12715,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405498,
+      "valueReference": 1174405492,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12797,7 +12797,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.integrator.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405499,
+      "valueReference": 1174405493,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12841,7 +12841,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405497,
+      "valueReference": 1174405491,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12851,7 +12851,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.bEINV_by_integration.feedback.y",
-      "valueReference": 1174405499,
+      "valueReference": 1174405493,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12915,7 +12915,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.pO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405500,
+      "valueReference": 1174405494,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12948,7 +12948,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12959,7 +12959,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405494,
+      "valueReference": 1174405488,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -12969,7 +12969,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.feedback1.y",
-      "valueReference": 1174405500,
+      "valueReference": 1174405494,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13020,7 +13020,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.to_Pa1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13030,7 +13030,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.ctO2",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13053,7 +13053,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.ctCO2",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13098,7 +13098,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.cdCO2",
-      "valueReference": 1711276413,
+      "valueReference": 1711276407,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13121,7 +13121,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.cdO2",
-      "valueReference": 1711276414,
+      "valueReference": 1711276408,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13145,7 +13145,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.ceHb",
       "description": "effiective concentration of hemoglobin (mmol/l)",
-      "valueReference": 1711276415,
+      "valueReference": 1711276409,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13168,7 +13168,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.sO2",
-      "valueReference": 1174405498,
+      "valueReference": 1174405492,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13197,7 +13197,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.cHCO3",
       "description": "outgoing concentration of HCO3",
-      "valueReference": 1711276416,
+      "valueReference": 1711276410,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13220,7 +13220,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.pH",
-      "valueReference": 1174405496,
+      "valueReference": 1174405490,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13250,7 +13250,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.pCO2",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13278,7 +13278,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.AlveolarCapillary.pO2",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13307,7 +13307,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.RER",
       "description": "Respiratory Exchange Fraction",
-      "valueReference": 1711276417,
+      "valueReference": 1711276411,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13335,7 +13335,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.ctO2",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13358,7 +13358,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.ctCO2",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13403,7 +13403,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.pH",
-      "valueReference": 1174405496,
+      "valueReference": 1174405490,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13433,7 +13433,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.sO2",
-      "valueReference": 1174405498,
+      "valueReference": 1174405492,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13461,7 +13461,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.pO2c",
-      "valueReference": 1174405506,
+      "valueReference": 1174405500,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13489,7 +13489,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_2.pCO2c",
-      "valueReference": 1174405495,
+      "valueReference": 1174405489,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13517,7 +13517,7 @@
     },
     {
       "name": "simpleRespiration_v4.vAi_BTPsFraction.VAi_BTPS_2",
-      "valueReference": 1174405473,
+      "valueReference": 1174405467,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13540,7 +13540,7 @@
     },
     {
       "name": "simpleRespiration_v4.vAi_BTPsFraction.VAi_BTPS",
-      "valueReference": 1174405404,
+      "valueReference": 1174405398,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13591,7 +13591,7 @@
     },
     {
       "name": "simpleRespiration_v4.vAi_BTPsFraction.VAi_BTPS_1",
-      "valueReference": 1174405507,
+      "valueReference": 1174405501,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13645,7 +13645,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.dPacCO2",
       "description": "alveolo-capillary PCO2 difference",
-      "valueReference": 1711276420,
+      "valueReference": 1711276414,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13673,7 +13673,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.VAi_BTPS",
-      "valueReference": 1174405507,
+      "valueReference": 1174405501,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13696,7 +13696,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.VO2",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13718,7 +13718,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.VCO2",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13740,7 +13740,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.VAe_BTPS1",
-      "valueReference": 1711276421,
+      "valueReference": 1711276415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13793,7 +13793,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.dPacCO2",
       "description": "alveolo-capillary PCO2 difference",
-      "valueReference": 1711276422,
+      "valueReference": 1711276416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13821,7 +13821,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VAi_BTPS",
-      "valueReference": 1174405507,
+      "valueReference": 1174405501,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13896,7 +13896,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.pAO2",
-      "valueReference": 1174405525,
+      "valueReference": 1174405519,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13924,7 +13924,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.pACO2",
-      "valueReference": 1174405526,
+      "valueReference": 1174405520,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -13952,7 +13952,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VAe_BTPS",
-      "valueReference": 1711276421,
+      "valueReference": 1711276415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14003,7 +14003,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VO2_STPD",
-      "valueReference": 1174405511,
+      "valueReference": 1174405505,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14026,7 +14026,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VCO2_STPD",
-      "valueReference": 1174405512,
+      "valueReference": 1174405506,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14049,7 +14049,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VAi_STPD",
-      "valueReference": 1174405513,
+      "valueReference": 1174405507,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14072,7 +14072,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VO2i_STPD",
-      "valueReference": 1174405514,
+      "valueReference": 1174405508,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14095,7 +14095,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VCO2i_STPD",
-      "valueReference": 1174405515,
+      "valueReference": 1174405509,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14118,7 +14118,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VAe_STPD",
-      "valueReference": 1174405516,
+      "valueReference": 1174405510,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14141,7 +14141,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VO2e_STPD",
-      "valueReference": 1174405517,
+      "valueReference": 1174405511,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14164,7 +14164,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.VCO2e_STPD",
-      "valueReference": 1174405518,
+      "valueReference": 1174405512,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14187,7 +14187,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.FACO2dry",
-      "valueReference": 1174405519,
+      "valueReference": 1174405513,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14215,7 +14215,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.FAO2dry",
-      "valueReference": 1174405520,
+      "valueReference": 1174405514,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14331,7 +14331,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.O2M",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14353,7 +14353,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alveolarUnit.CO2M",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14431,7 +14431,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PAO2",
-      "valueReference": 1174405525,
+      "valueReference": 1174405519,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14459,7 +14459,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PACO2",
-      "valueReference": 1174405526,
+      "valueReference": 1174405520,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14487,7 +14487,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PcO2",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14515,7 +14515,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.PcCO2",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14543,7 +14543,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.VO2",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14565,7 +14565,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.VCO2",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14642,7 +14642,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14653,7 +14653,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405526,
+      "valueReference": 1174405520,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14663,7 +14663,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback.y",
-      "valueReference": 1174405521,
+      "valueReference": 1174405515,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14702,7 +14702,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain.u",
       "description": "Input signal connector",
-      "valueReference": 1174405522,
+      "valueReference": 1174405516,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14713,7 +14713,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain.y",
       "description": "Output signal connector",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14724,7 +14724,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405525,
+      "valueReference": 1174405519,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14735,7 +14735,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14745,7 +14745,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback1.y",
-      "valueReference": 1174405523,
+      "valueReference": 1174405517,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14784,7 +14784,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain1.u",
       "description": "Input signal connector",
-      "valueReference": 1174405524,
+      "valueReference": 1174405518,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14795,7 +14795,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.gain1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14864,7 +14864,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback2.u1",
       "description": "Commanded input",
-      "valueReference": 1174405523,
+      "valueReference": 1174405517,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14885,7 +14885,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback2.y",
-      "valueReference": 1174405524,
+      "valueReference": 1174405518,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14955,7 +14955,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback3.u1",
       "description": "Commanded input",
-      "valueReference": 1174405521,
+      "valueReference": 1174405515,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14976,7 +14976,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.alvCapO2CO2flow.feedback3.y",
-      "valueReference": 1174405522,
+      "valueReference": 1174405516,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -14987,7 +14987,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.PO2c",
       "description": "end capillary PO2",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15016,7 +15016,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.PCO2c",
       "description": "end capillary PCO2",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15044,7 +15044,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.VAi_BTPS",
-      "valueReference": 1174405507,
+      "valueReference": 1174405501,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15067,7 +15067,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.VO2",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15089,7 +15089,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.VCO2",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15111,7 +15111,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.VAe_BTPS1",
-      "valueReference": 1711276421,
+      "valueReference": 1711276415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15135,7 +15135,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.PAO2",
       "description": "alveolar PAO2",
-      "valueReference": 1174405525,
+      "valueReference": 1174405519,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15164,7 +15164,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.alveolarPart_AlveolarCapillary.PACO2",
       "description": "Alveolar PACO2",
-      "valueReference": 1174405526,
+      "valueReference": 1174405520,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15193,7 +15193,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.rER_calculation.VCO2",
       "description": "VCO2 (molar flow rate)",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15216,7 +15216,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.rER_calculation.VO2",
       "description": "VO2 (molar flow rate)",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15239,7 +15239,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.rER_calculation.RER",
       "description": "Respiratory exchange ratio",
-      "valueReference": 1711276452,
+      "valueReference": 1711276446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15321,7 +15321,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.pCO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405527,
+      "valueReference": 1174405521,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15354,7 +15354,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.feedback.u1",
       "description": "Commanded input",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15365,7 +15365,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405528,
+      "valueReference": 1174405522,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15376,7 +15376,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.feedback.y",
-      "valueReference": 1174405527,
+      "valueReference": 1174405521,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15427,7 +15427,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.to_Pa.y",
       "description": "Output signal connector",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15438,7 +15438,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctCO2content.pCO2",
       "description": "pCO2 in Pa",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15466,7 +15466,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctCO2content.pH",
-      "valueReference": 1174405531,
+      "valueReference": 1174405525,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15497,7 +15497,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctCO2content.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405533,
+      "valueReference": 1174405527,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15526,7 +15526,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctCO2content.ctCO2",
       "description": "total blood CO2 concentration (in mmol/l)",
-      "valueReference": 1174405528,
+      "valueReference": 1174405522,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15550,7 +15550,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctCO2content.cHCO3",
       "description": "plasma HCO3 concentration (in mmol/l)",
-      "valueReference": 1711276451,
+      "valueReference": 1711276445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15574,7 +15574,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctCO2content.cdCO2p",
       "description": "plasma CO2 dissolved concentration (in mmol/l)",
-      "valueReference": 1711276448,
+      "valueReference": 1711276442,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15597,7 +15597,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.pH",
-      "valueReference": 1174405531,
+      "valueReference": 1174405525,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15627,7 +15627,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.pCO2",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15655,7 +15655,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.pO2",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15683,7 +15683,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.sO2",
-      "valueReference": 1174405533,
+      "valueReference": 1174405527,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15711,7 +15711,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.totalO2",
-      "valueReference": 1174405529,
+      "valueReference": 1174405523,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15735,7 +15735,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.cdO2p",
       "description": "dissolved O2 concentration in plasma",
-      "valueReference": 1711276449,
+      "valueReference": 1711276443,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15759,7 +15759,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bloodctO2content.ceHb",
       "description": "effective concentration of hemoglobin",
-      "valueReference": 1711276450,
+      "valueReference": 1711276444,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15783,7 +15783,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15812,7 +15812,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.pH",
       "description": "plasma pH at given temperature",
-      "valueReference": 1174405531,
+      "valueReference": 1174405525,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15866,7 +15866,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.pCO2",
       "description": "pCO2 at given temperature in Pa",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15895,7 +15895,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.pH",
       "description": "pH at given temperature",
-      "valueReference": 1174405531,
+      "valueReference": 1174405525,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15926,7 +15926,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.BEox",
       "description": "Base Excess (in fully oxygenated blood) in mmol/l",
-      "valueReference": 1174405532,
+      "valueReference": 1174405526,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15949,7 +15949,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.vanSlykeEquation.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405533,
+      "valueReference": 1174405527,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -15978,7 +15978,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.sO2",
       "description": "O2 hemoglobin saturation",
-      "valueReference": 1174405533,
+      "valueReference": 1174405527,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16060,7 +16060,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.integrator.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405534,
+      "valueReference": 1174405528,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16104,7 +16104,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.feedback.u2",
       "description": "Feedback input",
-      "valueReference": 1174405532,
+      "valueReference": 1174405526,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16114,7 +16114,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.bEINV_by_integration.feedback.y",
-      "valueReference": 1174405534,
+      "valueReference": 1174405528,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16178,7 +16178,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.pO2input_mmHg.u",
       "description": "Connector of Real input signal",
-      "valueReference": 1174405535,
+      "valueReference": 1174405529,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16211,7 +16211,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.feedback1.u1",
       "description": "Commanded input",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16222,7 +16222,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.feedback1.u2",
       "description": "Feedback input",
-      "valueReference": 1174405529,
+      "valueReference": 1174405523,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16232,7 +16232,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.feedback1.y",
-      "valueReference": 1174405535,
+      "valueReference": 1174405529,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16283,7 +16283,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.to_Pa1.y",
       "description": "Output signal connector",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16293,7 +16293,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.ctO2",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16316,7 +16316,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.ctCO2",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16361,7 +16361,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.cdCO2",
-      "valueReference": 1711276448,
+      "valueReference": 1711276442,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16384,7 +16384,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.cdO2",
-      "valueReference": 1711276449,
+      "valueReference": 1711276443,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16408,7 +16408,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.ceHb",
       "description": "effiective concentration of hemoglobin (mmol/l)",
-      "valueReference": 1711276450,
+      "valueReference": 1711276444,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16431,7 +16431,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.sO2",
-      "valueReference": 1174405533,
+      "valueReference": 1174405527,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16460,7 +16460,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.cHCO3",
       "description": "outgoing concentration of HCO3",
-      "valueReference": 1711276451,
+      "valueReference": 1711276445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16483,7 +16483,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.pH",
-      "valueReference": 1174405531,
+      "valueReference": 1174405525,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16513,7 +16513,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.pCO2",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16541,7 +16541,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.AlveolarCapillary.pO2",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16570,7 +16570,7 @@
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.RER",
       "description": "Respiratory Exchange Fraction",
-      "valueReference": 1711276452,
+      "valueReference": 1711276446,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16598,7 +16598,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.ctO2",
-      "valueReference": 1174405431,
+      "valueReference": 1174405425,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16621,7 +16621,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.ctCO2",
-      "valueReference": 1174405432,
+      "valueReference": 1174405426,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16666,7 +16666,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.pH",
-      "valueReference": 1174405531,
+      "valueReference": 1174405525,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16696,7 +16696,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.sO2",
-      "valueReference": 1174405533,
+      "valueReference": 1174405527,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16724,7 +16724,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.pO2c",
-      "valueReference": 1174405541,
+      "valueReference": 1174405535,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16752,7 +16752,7 @@
     },
     {
       "name": "simpleRespiration_v4.alveolarCapillaryUnit_1.pCO2c",
-      "valueReference": 1174405530,
+      "valueReference": 1174405524,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16781,7 +16781,7 @@
     {
       "name": "simpleRespiration_v4.add.u1",
       "description": "Connector of Real input signal 1",
-      "valueReference": 1711276386,
+      "valueReference": 1711276380,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16792,7 +16792,7 @@
     {
       "name": "simpleRespiration_v4.add.u2",
       "description": "Connector of Real input signal 2",
-      "valueReference": 1711276421,
+      "valueReference": 1711276415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16803,7 +16803,7 @@
     {
       "name": "simpleRespiration_v4.add.y",
       "description": "Connector of Real output signal",
-      "valueReference": 1711276342,
+      "valueReference": 1711276336,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16838,7 +16838,7 @@
     {
       "name": "simpleRespiration_v4.CO2c_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16886,7 +16886,7 @@
     {
       "name": "simpleRespiration_v4.CO2c_2.concentration",
       "description": "Concentration",
-      "valueReference": 1174405436,
+      "valueReference": 1174405430,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16910,7 +16910,7 @@
     {
       "name": "simpleRespiration_v4.O2c_2.q_in.conc",
       "description": "Solute concentration",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -16958,7 +16958,7 @@
     {
       "name": "simpleRespiration_v4.O2c_2.concentration",
       "description": "Concentration",
-      "valueReference": 1174405435,
+      "valueReference": 1174405429,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17038,7 +17038,7 @@
     {
       "name": "simpleRespiration_v4.add1.u1",
       "description": "Connector of Real input signal 1",
-      "valueReference": 1174405470,
+      "valueReference": 1174405464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17049,7 +17049,7 @@
     {
       "name": "simpleRespiration_v4.add1.u2",
       "description": "Connector of Real input signal 2",
-      "valueReference": 1174405388,
+      "valueReference": 1174405382,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17060,7 +17060,7 @@
     {
       "name": "simpleRespiration_v4.add1.y",
       "description": "Connector of Real output signal",
-      "valueReference": 1711276454,
+      "valueReference": 1711276448,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17095,7 +17095,7 @@
     {
       "name": "simpleRespiration_v4.add2.u1",
       "description": "Connector of Real input signal 1",
-      "valueReference": 1174405469,
+      "valueReference": 1174405463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17106,7 +17106,7 @@
     {
       "name": "simpleRespiration_v4.add2.u2",
       "description": "Connector of Real input signal 2",
-      "valueReference": 1174405381,
+      "valueReference": 1174405375,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17117,7 +17117,7 @@
     {
       "name": "simpleRespiration_v4.add2.y",
       "description": "Connector of Real output signal",
-      "valueReference": 1711276455,
+      "valueReference": 1711276449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17151,7 +17151,7 @@
     },
     {
       "name": "simpleRespiration_v4.VO2_add",
-      "valueReference": 1711276454,
+      "valueReference": 1711276448,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17173,7 +17173,7 @@
     },
     {
       "name": "simpleRespiration_v4.VCO2_add",
-      "valueReference": 1711276455,
+      "valueReference": 1711276449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17196,7 +17196,7 @@
     {
       "name": "simpleRespiration_v4.deadSpace.VI_BTPS",
       "description": "total inspired minute ventilation in BTPS",
-      "valueReference": 1174405403,
+      "valueReference": 1174405397,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17244,7 +17244,7 @@
     {
       "name": "simpleRespiration_v4.deadSpace.VAi_BTPS",
       "description": "inspired alveolar ventilation in BTPS",
-      "valueReference": 1174405404,
+      "valueReference": 1174405398,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17268,7 +17268,7 @@
     {
       "name": "simpleRespiration_v4.deadSpace.VD_VI",
       "description": "dead space fraction of the inspired ventilation",
-      "valueReference": 1711276456,
+      "valueReference": 1711276450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17322,7 +17322,7 @@
     {
       "name": "simpleRespiration_v4.addVE.u1",
       "description": "Connector of Real input signal 1",
-      "valueReference": 1711276342,
+      "valueReference": 1711276336,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17344,7 +17344,7 @@
     {
       "name": "simpleRespiration_v4.addVE.y",
       "description": "Connector of Real output signal",
-      "valueReference": 1711276317,
+      "valueReference": 1711276311,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17556,7 +17556,7 @@
     {
       "name": "chemoReflex.PCO2a",
       "description": "arteriální PCO2",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17585,7 +17585,7 @@
     {
       "name": "chemoReflex.pHa",
       "description": "arteriální pH",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17616,7 +17616,7 @@
     {
       "name": "chemoReflex.SaO2a",
       "description": "arteriální saturace hemoglobinu kyslíkem",
-      "valueReference": 1174405412,
+      "valueReference": 1174405406,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17645,7 +17645,7 @@
     {
       "name": "chemoReflex.VI_set",
       "description": "celková ventilace nastavená ručně (posuvník studenta)",
-      "valueReference": 1174405376,
+      "valueReference": 1174405370,
       "causality": "local",
       "variability": "discrete",
       "type": "real",
@@ -17722,7 +17722,7 @@
     {
       "name": "chemoReflex.VI_BTPS",
       "description": "celková inspirovaná ventilace, která jde do modelu",
-      "valueReference": 1174405403,
+      "valueReference": 1174405397,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -17746,7 +17746,7 @@
     {
       "name": "chemoReflex.VI_drive",
       "description": "co reflex žádá -- publikuje se i když je vypnutý",
-      "valueReference": 1174405545,
+      "valueReference": 1174405539,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18029,7 +18029,7 @@
     {
       "name": "curves.pO2Arterial",
       "description": "Aktuální arteriální pO2",
-      "valueReference": 1174405453,
+      "valueReference": 1174405447,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18058,7 +18058,7 @@
     {
       "name": "curves.pCO2Arterial",
       "description": "Aktuální arteriální pCO2",
-      "valueReference": 1174405409,
+      "valueReference": 1174405403,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18087,7 +18087,7 @@
     {
       "name": "curves.pHArterial",
       "description": "Aktuální arteriální pH (do Bohrova posunu křivky O2)",
-      "valueReference": 1174405410,
+      "valueReference": 1174405404,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18118,7 +18118,7 @@
     {
       "name": "curves.pO2Venous",
       "description": "Aktuální venózní pO2",
-      "valueReference": 1174405457,
+      "valueReference": 1174405451,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18147,7 +18147,7 @@
     {
       "name": "curves.pCO2Venous",
       "description": "Aktuální venózní pCO2",
-      "valueReference": 1174405421,
+      "valueReference": 1174405415,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18176,7 +18176,7 @@
     {
       "name": "curves.pHVenous",
       "description": "Aktuální venózní pH (do Bohrova posunu křivky O2)",
-      "valueReference": 1174405422,
+      "valueReference": 1174405416,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18365,9 +18365,9 @@
     {
       "name": "curves.pO2SweepTop",
       "description": "Skutečný konec přejezdu pO2",
-      "valueReference": 234881159,
+      "valueReference": 1711276483,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "unit": "bar",
       "displayFactor": 0.00001,
@@ -18393,9 +18393,9 @@
     {
       "name": "curves.pCO2SweepTop",
       "description": "Skutečný konec přejezdu pCO2",
-      "valueReference": 234881161,
+      "valueReference": 1711276484,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "unit": "bar",
       "displayFactor": 0.00001,
@@ -18435,7 +18435,7 @@
     {
       "name": "curves.pO2Sweep",
       "description": "Osa x křivky O2: přejížděný pO2 [mmHg]",
-      "valueReference": 1711276458,
+      "valueReference": 1711276452,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18463,7 +18463,7 @@
     {
       "name": "curves.pCO2Sweep",
       "description": "Osa x křivky CO2: přejížděný pCO2 [mmHg]",
-      "valueReference": 1711276459,
+      "valueReference": 1711276453,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18491,7 +18491,7 @@
     {
       "name": "curves.ctO2CurveArterial",
       "description": "Disociační křivka O2 arteriální krve [mmol/l]",
-      "valueReference": 1711276460,
+      "valueReference": 1711276454,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18502,7 +18502,7 @@
     {
       "name": "curves.ctO2CurveVenous",
       "description": "Disociační křivka O2 venózní krve [mmol/l]",
-      "valueReference": 1711276461,
+      "valueReference": 1711276455,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18513,7 +18513,7 @@
     {
       "name": "curves.ctCO2CurveArterial",
       "description": "Disociační křivka CO2 arteriální krve [mmol/l]",
-      "valueReference": 1711276462,
+      "valueReference": 1711276456,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18524,7 +18524,7 @@
     {
       "name": "curves.ctCO2CurveVenous",
       "description": "Disociační křivka CO2 venózní krve [mmol/l]",
-      "valueReference": 1711276463,
+      "valueReference": 1711276457,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18535,7 +18535,7 @@
     {
       "name": "curves.pHCurveArterial",
       "description": "pH na arteriální křivce CO2 (klesá s pCO2)",
-      "valueReference": 1711276464,
+      "valueReference": 1711276458,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18547,7 +18547,7 @@
     {
       "name": "curves.pHCurveVenous",
       "description": "pH na venózní křivce CO2 (klesá s pCO2)",
-      "valueReference": 1711276465,
+      "valueReference": 1711276459,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18559,7 +18559,7 @@
     {
       "name": "curves.pO2PointArterial",
       "description": "Arteriální pO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276466,
+      "valueReference": 1711276460,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18587,7 +18587,7 @@
     {
       "name": "curves.ctO2PointArterial",
       "description": "Arteriální celkový O2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276467,
+      "valueReference": 1711276461,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18598,7 +18598,7 @@
     {
       "name": "curves.pO2PointVenous",
       "description": "Venózní pO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276468,
+      "valueReference": 1711276462,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18626,7 +18626,7 @@
     {
       "name": "curves.ctO2PointVenous",
       "description": "Venózní celkový O2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276469,
+      "valueReference": 1711276463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18637,7 +18637,7 @@
     {
       "name": "curves.pCO2PointArterial",
       "description": "Arteriální pCO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276470,
+      "valueReference": 1711276464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18665,7 +18665,7 @@
     {
       "name": "curves.ctCO2PointArterial",
       "description": "Arteriální celkový CO2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276471,
+      "valueReference": 1711276465,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18676,7 +18676,7 @@
     {
       "name": "curves.pCO2PointVenous",
       "description": "Venózní pCO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276472,
+      "valueReference": 1711276466,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18704,7 +18704,7 @@
     {
       "name": "curves.ctCO2PointVenous",
       "description": "Venózní celkový CO2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276473,
+      "valueReference": 1711276467,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18715,7 +18715,7 @@
     {
       "name": "curves.pCO2LabelArterial",
       "description": "K arteriální křivce O2: pCO2 [mmHg]",
-      "valueReference": 1711276474,
+      "valueReference": 1711276468,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18743,7 +18743,7 @@
     {
       "name": "curves.pCO2LabelVenous",
       "description": "K venózní křivce O2: pCO2 [mmHg]",
-      "valueReference": 1711276475,
+      "valueReference": 1711276469,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18771,7 +18771,7 @@
     {
       "name": "curves.sO2LabelArterial",
       "description": "K arteriální křivce CO2: sO2 [%]",
-      "valueReference": 1711276476,
+      "valueReference": 1711276470,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18799,7 +18799,7 @@
     {
       "name": "curves.sO2LabelVenous",
       "description": "K venózní křivce CO2: sO2 [%]",
-      "valueReference": 1711276477,
+      "valueReference": 1711276471,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18839,7 +18839,7 @@
     {
       "name": "curves.s",
       "description": "Poloha přejezdu, tam a zpátky",
-      "valueReference": 1711276478,
+      "valueReference": 1711276472,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18850,7 +18850,7 @@
     {
       "name": "curves.pO2x",
       "description": "Přejížděný pO2 v SI",
-      "valueReference": 1711276479,
+      "valueReference": 1711276473,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18878,7 +18878,7 @@
     {
       "name": "curves.pCO2x",
       "description": "Přejížděný pCO2 v SI",
-      "valueReference": 1711276480,
+      "valueReference": 1711276474,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18905,9 +18905,9 @@
     },
     {
       "name": "curves.kneeO2",
-      "valueReference": 100663520,
+      "valueReference": 1711276475,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "displayFactor": 1,
       "displayOffset": 0,
@@ -18915,9 +18915,9 @@
     },
     {
       "name": "curves.kneeCO2",
-      "valueReference": 100663521,
+      "valueReference": 1711276476,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "displayFactor": 1,
       "displayOffset": 0,
@@ -18926,7 +18926,7 @@
     {
       "name": "curves.sO2Arterial",
       "description": "Saturace arteriální krve",
-      "valueReference": 1711276481,
+      "valueReference": 1711276477,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18954,7 +18954,7 @@
     {
       "name": "curves.sO2Venous",
       "description": "Saturace venózní krve",
-      "valueReference": 1711276482,
+      "valueReference": 1711276478,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18982,7 +18982,7 @@
     {
       "name": "curves.pHPointArterial",
       "description": "pH v arteriálním bodě křivky CO2",
-      "valueReference": 1711276483,
+      "valueReference": 1711276479,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18994,7 +18994,7 @@
     {
       "name": "curves.pHPointVenous",
       "description": "pH ve venózním bodě křivky CO2",
-      "valueReference": 1711276484,
+      "valueReference": 1711276480,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19002,6 +19002,122 @@
       "displayOffset": 0,
       "unitOptions": [],
       "start": 7.37
+    },
+    {
+      "name": "pO2Highest",
+      "description": "nejvyšší PO2 ze všech zobrazovaných krví",
+      "valueReference": 1711276481,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "mmHg",
+      "displayFactor": 0.007500615758456563,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "Pa",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "bar",
+          "displayFactor": 0.00001,
+          "displayOffset": 0
+        },
+        {
+          "unit": "mmHg",
+          "displayFactor": 0.007500615758456563,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 133.322387415
+    },
+    {
+      "name": "pCO2Highest",
+      "description": "nejvyšší PCO2 ze všech zobrazovaných krví",
+      "valueReference": 1711276482,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "mmHg",
+      "displayFactor": 0.007500615758456563,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "Pa",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "bar",
+          "displayFactor": 0.00001,
+          "displayOffset": 0
+        },
+        {
+          "unit": "mmHg",
+          "displayFactor": 0.007500615758456563,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 133.322387415
+    },
+    {
+      "name": "pO2SweepTop",
+      "description": "kam dojede přejezd křivek O2 (osa x)",
+      "valueReference": 1711276483,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "mmHg",
+      "displayFactor": 0.007500615758456563,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "Pa",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "bar",
+          "displayFactor": 0.00001,
+          "displayOffset": 0
+        },
+        {
+          "unit": "mmHg",
+          "displayFactor": 0.007500615758456563,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 133.322387415
+    },
+    {
+      "name": "pCO2SweepTop",
+      "description": "kam dojede přejezd křivek CO2 (osa x)",
+      "valueReference": 1711276484,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "mmHg",
+      "displayFactor": 0.007500615758456563,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "Pa",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "bar",
+          "displayFactor": 0.00001,
+          "displayOffset": 0
+        },
+        {
+          "unit": "mmHg",
+          "displayFactor": 0.007500615758456563,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 133.322387415
     },
     {
       "name": "normalCurve.pO2",
@@ -19118,7 +19234,7 @@
     {
       "name": "normalCurve.pO2SweepFrom",
       "description": "Začátek přejezdu pO2 (0,1 mmHg)",
-      "valueReference": 100663522,
+      "valueReference": 100663520,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19146,7 +19262,7 @@
     {
       "name": "normalCurve.pO2SweepTo",
       "description": "Konec přejezdu pO2 (120 mmHg)",
-      "valueReference": 100663523,
+      "valueReference": 100663521,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19174,7 +19290,7 @@
     {
       "name": "normalCurve.pCO2SweepFrom",
       "description": "Začátek přejezdu pCO2 (1 mmHg)",
-      "valueReference": 100663524,
+      "valueReference": 100663522,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19202,7 +19318,7 @@
     {
       "name": "normalCurve.pCO2SweepTo",
       "description": "Konec přejezdu pCO2 (70 mmHg)",
-      "valueReference": 100663525,
+      "valueReference": 100663523,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19230,7 +19346,7 @@
     {
       "name": "normalCurve.sweepTime",
       "description": "Za jak dlouho jsou křivky nakreslené celé",
-      "valueReference": 100663526,
+      "valueReference": 100663524,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19248,9 +19364,9 @@
     {
       "name": "normalCurve.pO2SweepTop",
       "description": "Skutečný konec přejezdu pO2",
-      "valueReference": 100663523,
+      "valueReference": 1711276483,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "unit": "bar",
       "displayFactor": 0.00001,
@@ -19276,9 +19392,9 @@
     {
       "name": "normalCurve.pCO2SweepTop",
       "description": "Skutečný konec přejezdu pCO2",
-      "valueReference": 100663525,
+      "valueReference": 1711276484,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "unit": "bar",
       "displayFactor": 0.00001,
@@ -19304,7 +19420,7 @@
     {
       "name": "normalCurve.sweepKnee",
       "description": "Jaký díl přejezdu připadne na rozsah do pO2SweepTo, když osa sahá dál",
-      "valueReference": 100663527,
+      "valueReference": 100663525,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19351,7 +19467,7 @@
     {
       "name": "normalCurve.pO2Point",
       "description": "pO2 [mmHg] -- bod na ose x",
-      "valueReference": 100663528,
+      "valueReference": 100663526,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19379,7 +19495,7 @@
     {
       "name": "normalCurve.ctO2Point",
       "description": "Celkový O2 [mmol/l] -- bod na ose y",
-      "valueReference": 100663529,
+      "valueReference": 100663527,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19390,7 +19506,7 @@
     {
       "name": "normalCurve.pCO2Point",
       "description": "pCO2 [mmHg] -- bod na ose x",
-      "valueReference": 100663530,
+      "valueReference": 100663528,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19418,7 +19534,7 @@
     {
       "name": "normalCurve.ctCO2Point",
       "description": "Celkový CO2 [mmol/l] -- bod na ose y",
-      "valueReference": 100663531,
+      "valueReference": 100663529,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19429,7 +19545,7 @@
     {
       "name": "normalCurve.sO2Label",
       "description": "Saturace [%]",
-      "valueReference": 100663532,
+      "valueReference": 100663530,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19535,9 +19651,9 @@
     },
     {
       "name": "normalCurve.kneeO2",
-      "valueReference": 100663533,
+      "valueReference": 1711276491,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "displayFactor": 1,
       "displayOffset": 0,
@@ -19545,9 +19661,9 @@
     },
     {
       "name": "normalCurve.kneeCO2",
-      "valueReference": 100663534,
+      "valueReference": 1711276492,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "displayFactor": 1,
       "displayOffset": 0,
@@ -19556,7 +19672,7 @@
     {
       "name": "normalCurve.sO2",
       "description": "Saturace té krve",
-      "valueReference": 100663535,
+      "valueReference": 100663531,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19584,7 +19700,7 @@
     {
       "name": "normalCurve.pHPoint",
       "description": "pH v bodě křivky CO2",
-      "valueReference": 100663536,
+      "valueReference": 100663532,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19936,7 +20052,7 @@
     {
       "name": "normalVenousCurve.pO2SweepFrom",
       "description": "Začátek přejezdu pO2 (0,1 mmHg)",
-      "valueReference": 100663537,
+      "valueReference": 100663533,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19964,7 +20080,7 @@
     {
       "name": "normalVenousCurve.pO2SweepTo",
       "description": "Konec přejezdu pO2 (120 mmHg)",
-      "valueReference": 100663538,
+      "valueReference": 100663534,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19992,7 +20108,7 @@
     {
       "name": "normalVenousCurve.pCO2SweepFrom",
       "description": "Začátek přejezdu pCO2 (1 mmHg)",
-      "valueReference": 100663539,
+      "valueReference": 100663535,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20020,7 +20136,7 @@
     {
       "name": "normalVenousCurve.pCO2SweepTo",
       "description": "Konec přejezdu pCO2 (70 mmHg)",
-      "valueReference": 100663540,
+      "valueReference": 100663536,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20048,7 +20164,7 @@
     {
       "name": "normalVenousCurve.sweepTime",
       "description": "Za jak dlouho jsou křivky nakreslené celé",
-      "valueReference": 100663541,
+      "valueReference": 100663537,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20066,9 +20182,9 @@
     {
       "name": "normalVenousCurve.pO2SweepTop",
       "description": "Skutečný konec přejezdu pO2",
-      "valueReference": 100663538,
+      "valueReference": 1711276483,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "unit": "bar",
       "displayFactor": 0.00001,
@@ -20094,9 +20210,9 @@
     {
       "name": "normalVenousCurve.pCO2SweepTop",
       "description": "Skutečný konec přejezdu pCO2",
-      "valueReference": 100663540,
+      "valueReference": 1711276484,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "unit": "bar",
       "displayFactor": 0.00001,
@@ -20122,7 +20238,7 @@
     {
       "name": "normalVenousCurve.sweepKnee",
       "description": "Jaký díl přejezdu připadne na rozsah do pO2SweepTo, když osa sahá dál",
-      "valueReference": 100663542,
+      "valueReference": 100663538,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20135,7 +20251,7 @@
     {
       "name": "normalVenousCurve.ctO2Curve",
       "description": "Disociační křivka O2 té krve [mmol/l]",
-      "valueReference": 1711276491,
+      "valueReference": 1711276493,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20146,7 +20262,7 @@
     {
       "name": "normalVenousCurve.ctCO2Curve",
       "description": "Disociační křivka CO2 té krve [mmol/l]",
-      "valueReference": 1711276492,
+      "valueReference": 1711276494,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20157,7 +20273,7 @@
     {
       "name": "normalVenousCurve.pHCurve",
       "description": "pH na křivce CO2 (klesá s pCO2)",
-      "valueReference": 1711276493,
+      "valueReference": 1711276495,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20169,7 +20285,7 @@
     {
       "name": "normalVenousCurve.pO2Point",
       "description": "pO2 [mmHg] -- bod na ose x",
-      "valueReference": 100663543,
+      "valueReference": 100663539,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20197,7 +20313,7 @@
     {
       "name": "normalVenousCurve.ctO2Point",
       "description": "Celkový O2 [mmol/l] -- bod na ose y",
-      "valueReference": 100663544,
+      "valueReference": 100663540,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20208,7 +20324,7 @@
     {
       "name": "normalVenousCurve.pCO2Point",
       "description": "pCO2 [mmHg] -- bod na ose x",
-      "valueReference": 100663545,
+      "valueReference": 100663541,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20236,7 +20352,7 @@
     {
       "name": "normalVenousCurve.ctCO2Point",
       "description": "Celkový CO2 [mmol/l] -- bod na ose y",
-      "valueReference": 100663546,
+      "valueReference": 100663542,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20247,7 +20363,7 @@
     {
       "name": "normalVenousCurve.sO2Label",
       "description": "Saturace [%]",
-      "valueReference": 100663547,
+      "valueReference": 100663543,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20287,7 +20403,7 @@
     {
       "name": "normalVenousCurve.s",
       "description": "Poloha přejezdu, tam a zpátky -- táž jako v O2CO2Curves",
-      "valueReference": 1711276494,
+      "valueReference": 1711276496,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20298,7 +20414,7 @@
     {
       "name": "normalVenousCurve.pO2x",
       "description": "Přejížděný pO2 v SI",
-      "valueReference": 1711276495,
+      "valueReference": 1711276497,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20326,7 +20442,7 @@
     {
       "name": "normalVenousCurve.pCO2x",
       "description": "Přejížděný pCO2 v SI",
-      "valueReference": 1711276496,
+      "valueReference": 1711276498,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20353,9 +20469,9 @@
     },
     {
       "name": "normalVenousCurve.kneeO2",
-      "valueReference": 100663548,
+      "valueReference": 1711276499,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "displayFactor": 1,
       "displayOffset": 0,
@@ -20363,9 +20479,9 @@
     },
     {
       "name": "normalVenousCurve.kneeCO2",
-      "valueReference": 100663549,
+      "valueReference": 1711276500,
       "causality": "local",
-      "variability": "tunable",
+      "variability": "continuous",
       "type": "real",
       "displayFactor": 1,
       "displayOffset": 0,
@@ -20374,7 +20490,7 @@
     {
       "name": "normalVenousCurve.sO2",
       "description": "Saturace té krve",
-      "valueReference": 100663550,
+      "valueReference": 100663544,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -20402,7 +20518,7 @@
     {
       "name": "normalVenousCurve.pHPoint",
       "description": "pH v bodě křivky CO2",
-      "valueReference": 100663551,
+      "valueReference": 100663545,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
