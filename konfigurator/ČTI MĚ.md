@@ -19,7 +19,7 @@ Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez př
 | Tepenný strom a pulzová vlna | `metadata/arterial-tree.json` | 2663 |
 | Dodání dortu (OPM, kvalitativní) | `metadata/cake-providing.json` | 54 |
 | Kávovar (OPM, kvalitativní) | `metadata/coffee-brewing.json` | 31 |
-| Disociační křivky O₂ a CO₂ | `metadata/dissociation-curves.json` | 981 |
+| Disociační křivky O₂ a CO₂ | `metadata/dissociation-curves.json` | 982 |
 | Zásoba železa ve ferritinu | `metadata/ferritin.json` | 39 |
 | Zásoba železa ve ferritinu (varianta) | `metadata/ferritin-variant.json` | 41 |
 | Hodgkin–Huxley — dráždivá membrána | `metadata/hodgkin-huxley.json` | 94 |
@@ -28,7 +28,7 @@ Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez př
 | Normální krevní oběh | `metadata/normal-circulation.json` | 657 |
 | Normální oběh (z OPM diagramu) | `metadata/normal-circulation-opm.json` | 225 |
 | Respirace s mrtvým prostorem a chemoreflexem | `metadata/respiration-chemoreflex.json` | 960 |
-| Mechanika dýchání a nerovnoměrná plíce | `metadata/respiration-mechanics.json` | 923 |
+| Mechanika dýchání a nerovnoměrná plíce | `metadata/respiration-mechanics.json` | 928 |
 | Vytápění místnosti | `metadata/room-heating.json` | 9 |
 | Vytápění místnosti (varianta) | `metadata/room-heating-variant.json` | 9 |
 | Samoobslužná myčka (OPM, kvalitativní) | `metadata/self-service-car-wash.json` | 54 |
