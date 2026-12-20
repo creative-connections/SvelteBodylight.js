@@ -2,7 +2,7 @@
   "fmiVersion": "2.0",
   "modelName": "RespirationModeling.ChemicalsPokusy.Tests.TestSimpleRespirationChemoReflex_v4",
   "modelIdentifier": "RespirationModeling_ChemicalsPokusy_Tests_TestSimpleRespirationChemoReflex_0v4",
-  "guid": "{bac482e9-903a-4d93-8bfc-57e6bc1ecb2a}",
+  "guid": "{333eb690-c6df-4554-9e65-9634f9a871ae}",
   "generationTool": "Dymola Version 2025x Refresh 1, 2025-04-11 (Co-simulation using Cvode)",
   "solverTolerance": 1e-8,
   "variables": [

@@ -2,7 +2,7 @@
   "fmiVersion": "2.0",
   "modelName": "RespirationModeling.ChemicalsPokusy.Tests.TestSimpleRespirationMechanicsVQ_v4",
   "modelIdentifier": "RespirationModeling_ChemicalsPokusy_Tests_TestSimpleRespirationMechanicsVQ_0v4",
-  "guid": "{f1e32c2b-1b58-488d-98d1-d2c4ffa73b37}",
+  "guid": "{8f5b64d8-4d37-4e7b-be9b-b4d9592836eb}",
   "generationTool": "Dymola Version 2025x Refresh 1, 2025-04-11 (Co-simulation using Cvode)",
   "solverTolerance": 1e-8,
   "variables": [
@@ -17530,65 +17530,6 @@
       "nominal": 0.01
     },
     {
-      "name": "reflexOn.k",
-      "description": "Constant Fraction output value",
-      "valueReference": 16777339,
-      "causality": "parameter",
-      "variability": "tunable",
-      "type": "real",
-      "unit": "%",
-      "displayFactor": 100,
-      "displayOffset": 0,
-      "unitOptions": [
-        {
-          "unit": "1",
-          "displayFactor": 1,
-          "displayOffset": 0
-        },
-        {
-          "unit": "%",
-          "displayFactor": 100,
-          "displayOffset": 0
-        },
-        {
-          "unit": "1",
-          "displayFactor": 1,
-          "displayOffset": 0
-        }
-      ],
-      "nominal": 0.01,
-      "start": 0
-    },
-    {
-      "name": "reflexOn.y",
-      "description": "Fraction constant",
-      "valueReference": 234881147,
-      "causality": "local",
-      "variability": "tunable",
-      "type": "real",
-      "unit": "%",
-      "displayFactor": 100,
-      "displayOffset": 0,
-      "unitOptions": [
-        {
-          "unit": "1",
-          "displayFactor": 1,
-          "displayOffset": 0
-        },
-        {
-          "unit": "%",
-          "displayFactor": 100,
-          "displayOffset": 0
-        },
-        {
-          "unit": "1",
-          "displayFactor": 1,
-          "displayOffset": 0
-        }
-      ],
-      "nominal": 0.01
-    },
-    {
       "name": "chemoReflex.PCO2a",
       "description": "arteriální PCO2",
       "valueReference": 1174405389,
@@ -17704,7 +17645,7 @@
     {
       "name": "chemoReflex.reflexOn",
       "description": "0 = ventilaci řídí posuvník, 1 = řídí ji chemoreflex",
-      "valueReference": 234881147,
+      "valueReference": 100663521,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -17805,7 +17746,7 @@
     {
       "name": "chemoReflex.VI_0",
       "description": "ventilace v pracovním bodě (6,41 l/min)",
-      "valueReference": 16777340,
+      "valueReference": 16777339,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17830,7 +17771,7 @@
     {
       "name": "chemoReflex.PCO2_set",
       "description": "PaCO2 pracovního bodu (40,00 mmHg)",
-      "valueReference": 16777341,
+      "valueReference": 16777340,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17860,7 +17801,7 @@
     {
       "name": "chemoReflex.pH_set",
       "description": "pHa pracovního bodu",
-      "valueReference": 16777342,
+      "valueReference": 16777341,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17892,7 +17833,7 @@
     {
       "name": "chemoReflex.gainCO2",
       "description": "citlivost na PaCO2 (2 l/min na mmHg)",
-      "valueReference": 16777343,
+      "valueReference": 16777342,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17911,7 +17852,7 @@
     {
       "name": "chemoReflex.gainpH",
       "description": "citlivost na pH (219 l/min na jednotku pH, kalibrováno na Winterovu formuli)",
-      "valueReference": 16777344,
+      "valueReference": 16777343,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17935,7 +17876,7 @@
     {
       "name": "chemoReflex.SaO2_set",
       "description": "saturace pracovního bodu (kotva kyslíkové větve)",
-      "valueReference": 16777345,
+      "valueReference": 16777344,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17965,7 +17906,7 @@
     {
       "name": "chemoReflex.gainO2",
       "description": "citlivost na desaturaci (1,2 l/min na procento SaO2)",
-      "valueReference": 16777346,
+      "valueReference": 16777345,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -17989,7 +17930,7 @@
     {
       "name": "chemoReflex.VI_min",
       "description": "absolutní dolní mez (0,6 l/min)",
-      "valueReference": 16777347,
+      "valueReference": 16777346,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18014,7 +17955,7 @@
     {
       "name": "chemoReflex.VA_min",
       "description": "nejnižší alveolární ventilace, kterou model unese (1,8 l/min)",
-      "valueReference": 16777348,
+      "valueReference": 16777347,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18039,7 +17980,7 @@
     {
       "name": "chemoReflex.VI_max",
       "description": "horní mez (40 l/min)",
-      "valueReference": 16777349,
+      "valueReference": 16777348,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18064,7 +18005,7 @@
     {
       "name": "chemoReflex.kInt",
       "description": "rychlost integrace odchylky (0 = čistě proporcionální odpověď)",
-      "valueReference": 16777350,
+      "valueReference": 16777349,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18083,7 +18024,7 @@
     {
       "name": "chemoReflex.antiWindup",
       "description": "síla zpětného dopočtu na mezích (bezrozměrně)",
-      "valueReference": 16777351,
+      "valueReference": 16777350,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18186,7 +18127,7 @@
     {
       "name": "splitOn.k",
       "description": "Constant Fraction output value",
-      "valueReference": 16777352,
+      "valueReference": 16777351,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18216,7 +18157,7 @@
     {
       "name": "splitOn.y",
       "description": "Fraction constant",
-      "valueReference": 234881160,
+      "valueReference": 234881159,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18245,7 +18186,7 @@
     {
       "name": "ventOn.k",
       "description": "Constant Fraction output value",
-      "valueReference": 16777353,
+      "valueReference": 16777352,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18275,7 +18216,7 @@
     {
       "name": "ventOn.y",
       "description": "Fraction constant",
-      "valueReference": 234881161,
+      "valueReference": 234881160,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18381,7 +18322,7 @@
     {
       "name": "regionalMechanics.splitOn",
       "description": "0 = podíl ventilace zadává posuvník, 1 = počítá ho mechanika",
-      "valueReference": 234881160,
+      "valueReference": 234881159,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18410,7 +18351,7 @@
     {
       "name": "regionalMechanics.ventOn",
       "description": "0 = ventilaci zadává posuvník, 1 = počítá ji mechanika, 2 = úsilí řídí chemoreflex",
-      "valueReference": 234881161,
+      "valueReference": 234881160,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18540,7 +18481,7 @@
     {
       "name": "regionalMechanics.C_1",
       "description": "poddajnost prvního okrsku (100 ml/cmH2O)",
-      "valueReference": 16777354,
+      "valueReference": 16777353,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18565,7 +18506,7 @@
     {
       "name": "regionalMechanics.C_2",
       "description": "poddajnost druhého okrsku (100 ml/cmH2O)",
-      "valueReference": 16777355,
+      "valueReference": 16777354,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18590,7 +18531,7 @@
     {
       "name": "regionalMechanics.R_1",
       "description": "odpor dýchacích cest prvního okrsku (3 cmH2O/(l/s))",
-      "valueReference": 16777356,
+      "valueReference": 16777355,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18616,7 +18557,7 @@
     {
       "name": "regionalMechanics.R_2",
       "description": "odpor dýchacích cest druhého okrsku (3 cmH2O/(l/s))",
-      "valueReference": 16777357,
+      "valueReference": 16777356,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18642,7 +18583,7 @@
     {
       "name": "regionalMechanics.C_cw",
       "description": "poddajnost hrudní stěny (200 ml/cmH2O)",
-      "valueReference": 16777358,
+      "valueReference": 16777357,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18667,7 +18608,7 @@
     {
       "name": "regionalMechanics.Pmus",
       "description": "rozkyv tlaku dýchacích svalů (5,53 cmH2O; dopočteno na V_T 534 ml)",
-      "valueReference": 16777359,
+      "valueReference": 16777358,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18697,7 +18638,7 @@
     {
       "name": "regionalMechanics.RR",
       "description": "dechová frekvence (12/min)",
-      "valueReference": 16777360,
+      "valueReference": 16777359,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18721,7 +18662,7 @@
     {
       "name": "regionalMechanics.VD_anat",
       "description": "anatomický mrtvý prostor na jeden dech (150 ml)",
-      "valueReference": 16777361,
+      "valueReference": 16777360,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18747,7 +18688,7 @@
     {
       "name": "regionalMechanics.VA_min",
       "description": "nejnižší alveolární ventilace, kterou model unese (1,8 l/min)",
-      "valueReference": 16777362,
+      "valueReference": 16777361,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18772,7 +18713,7 @@
     {
       "name": "regionalMechanics.Pmus_max",
       "description": "nejvyšší rozkyv, který svaly udrží (500 % normálu)",
-      "valueReference": 16777363,
+      "valueReference": 16777362,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18802,7 +18743,7 @@
     {
       "name": "regionalMechanics.tau_1",
       "description": "časová konstanta prvního okrsku",
-      "valueReference": 100663521,
+      "valueReference": 100663522,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18826,7 +18767,7 @@
     {
       "name": "regionalMechanics.tau_2",
       "description": "časová konstanta druhého okrsku",
-      "valueReference": 100663522,
+      "valueReference": 100663523,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18850,7 +18791,7 @@
     {
       "name": "regionalMechanics.Cdyn_1",
       "description": "dynamická poddajnost prvního okrsku při této frekvenci",
-      "valueReference": 100663523,
+      "valueReference": 100663524,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18874,7 +18815,7 @@
     {
       "name": "regionalMechanics.Cdyn_2",
       "description": "dynamická poddajnost druhého okrsku při této frekvenci",
-      "valueReference": 100663524,
+      "valueReference": 100663525,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18898,7 +18839,7 @@
     {
       "name": "regionalMechanics.Cdyn_L",
       "description": "dynamická poddajnost plic (okrsky paralelně)",
-      "valueReference": 100663525,
+      "valueReference": 100663526,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18922,7 +18863,7 @@
     {
       "name": "regionalMechanics.Cdyn_rs",
       "description": "dynamická poddajnost celé soustavy (hrudní stěna v sérii)",
-      "valueReference": 100663526,
+      "valueReference": 100663527,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19054,7 +18995,7 @@
     {
       "name": "regionalMechanics.VAi_F_mech",
       "description": "podíl ventilace podle mechaniky",
-      "valueReference": 100663527,
+      "valueReference": 100663528,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19083,7 +19024,7 @@
     {
       "name": "regionalMechanics.ventWeight",
       "description": "1 v polohách, kde ventilaci počítá mechanika (tedy v 1 i ve 2)",
-      "valueReference": 100663528,
+      "valueReference": 100663529,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19112,7 +19053,7 @@
     {
       "name": "regionalMechanics.effortOn",
       "description": "1 jen v poloze 2, kde úsilí řídí reflex",
-      "valueReference": 100663529,
+      "valueReference": 100663521,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -19434,7 +19375,7 @@
     {
       "name": "curves.pO2SweepFrom",
       "description": "Začátek přejezdu pO2 (0,1 mmHg)",
-      "valueReference": 16777364,
+      "valueReference": 16777363,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19463,7 +19404,7 @@
     {
       "name": "curves.pO2SweepTo",
       "description": "Konec přejezdu pO2 (120 mmHg)",
-      "valueReference": 16777365,
+      "valueReference": 16777364,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19492,7 +19433,7 @@
     {
       "name": "curves.pCO2SweepFrom",
       "description": "Začátek přejezdu pCO2 (1 mmHg)",
-      "valueReference": 16777366,
+      "valueReference": 16777365,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19521,7 +19462,7 @@
     {
       "name": "curves.pCO2SweepTo",
       "description": "Konec přejezdu pCO2 (70 mmHg)",
-      "valueReference": 16777367,
+      "valueReference": 16777366,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19550,7 +19491,7 @@
     {
       "name": "curves.sweepTime",
       "description": "Za jak dlouho jsou křivky nakreslené celé",
-      "valueReference": 16777368,
+      "valueReference": 16777367,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19630,7 +19571,7 @@
     {
       "name": "curves.sweepKnee",
       "description": "Jaký díl přejezdu připadne na rozsah do pO2SweepTo, když osa sahá dál",
-      "valueReference": 16777369,
+      "valueReference": 16777368,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
