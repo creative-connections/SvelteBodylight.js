@@ -2,9 +2,9 @@
   "fmiVersion": "2.0",
   "modelName": "RespirationModeling.ChemicalsPokusy.Tests.TestSimpleRespirationMechanicsVQ_v4",
   "modelIdentifier": "RespirationModeling_ChemicalsPokusy_Tests_TestSimpleRespirationMechanicsVQ_0v4",
-  "guid": "{dc840071-269f-43de-b6e5-7144822ae1c7}",
+  "guid": "{f1e32c2b-1b58-488d-98d1-d2c4ffa73b37}",
   "generationTool": "Dymola Version 2025x Refresh 1, 2025-04-11 (Co-simulation using Cvode)",
-  "solverTolerance": 1e-7,
+  "solverTolerance": 1e-8,
   "variables": [
     {
       "name": "modelSettings.cAlb",
@@ -18062,9 +18062,131 @@
       "start": 0.00066667
     },
     {
+      "name": "chemoReflex.kInt",
+      "description": "rychlost integrace odchylky (0 = čistě proporcionální odpověď)",
+      "valueReference": 16777350,
+      "causality": "parameter",
+      "variability": "tunable",
+      "type": "real",
+      "unit": "1/s",
+      "displayFactor": 1,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "1/s",
+          "displayFactor": 1,
+          "displayOffset": 0
+        }
+      ],
+      "start": 0
+    },
+    {
+      "name": "chemoReflex.antiWindup",
+      "description": "síla zpětného dopočtu na mezích (bezrozměrně)",
+      "valueReference": 16777351,
+      "causality": "parameter",
+      "variability": "tunable",
+      "type": "real",
+      "displayFactor": 1,
+      "displayOffset": 0,
+      "unitOptions": [],
+      "start": 10
+    },
+    {
+      "name": "chemoReflex.stimulus",
+      "description": "součet všech tří podnětů, nula v pracovním bodě",
+      "valueReference": 1174405527,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "ml/min",
+      "displayFactor": 60000000,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "m3/s",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "ml/min",
+          "displayFactor": 60000000,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 1.6666666666666667e-8
+    },
+    {
+      "name": "chemoReflex.unclampedDrive",
+      "description": "žádost reflexu před oříznutím mezemi",
+      "valueReference": 1174405528,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "ml/min",
+      "displayFactor": 60000000,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "m3/s",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "ml/min",
+          "displayFactor": 60000000,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 1.6666666666666667e-8
+    },
+    {
+      "name": "chemoReflex.integralDrive",
+      "description": "co integrace k žádosti přidala",
+      "valueReference": 33554455,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "ml/min",
+      "displayFactor": 60000000,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "m3/s",
+          "displayFactor": 1,
+          "displayOffset": 0
+        },
+        {
+          "unit": "ml/min",
+          "displayFactor": 60000000,
+          "displayOffset": 0
+        }
+      ],
+      "nominal": 1.6666666666666667e-8,
+      "start": 0
+    },
+    {
+      "name": "der(chemoReflex.integralDrive)",
+      "description": "der(co integrace k žádosti přidala)",
+      "valueReference": 1124073495,
+      "causality": "local",
+      "variability": "continuous",
+      "type": "real",
+      "unit": "m3/s2",
+      "displayFactor": 1,
+      "displayOffset": 0,
+      "unitOptions": [
+        {
+          "unit": "m3/s2",
+          "displayFactor": 1,
+          "displayOffset": 0
+        }
+      ]
+    },
+    {
       "name": "splitOn.k",
       "description": "Constant Fraction output value",
-      "valueReference": 16777350,
+      "valueReference": 16777352,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18094,7 +18216,7 @@
     {
       "name": "splitOn.y",
       "description": "Fraction constant",
-      "valueReference": 234881158,
+      "valueReference": 234881160,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18123,7 +18245,7 @@
     {
       "name": "ventOn.k",
       "description": "Constant Fraction output value",
-      "valueReference": 16777351,
+      "valueReference": 16777353,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18153,7 +18275,7 @@
     {
       "name": "ventOn.y",
       "description": "Fraction constant",
-      "valueReference": 234881159,
+      "valueReference": 234881161,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18259,7 +18381,7 @@
     {
       "name": "regionalMechanics.splitOn",
       "description": "0 = podíl ventilace zadává posuvník, 1 = počítá ho mechanika",
-      "valueReference": 234881158,
+      "valueReference": 234881160,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18288,7 +18410,7 @@
     {
       "name": "regionalMechanics.ventOn",
       "description": "0 = ventilaci zadává posuvník, 1 = počítá ji mechanika, 2 = úsilí řídí chemoreflex",
-      "valueReference": 234881159,
+      "valueReference": 234881161,
       "causality": "local",
       "variability": "tunable",
       "type": "real",
@@ -18418,7 +18540,7 @@
     {
       "name": "regionalMechanics.C_1",
       "description": "poddajnost prvního okrsku (100 ml/cmH2O)",
-      "valueReference": 16777352,
+      "valueReference": 16777354,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18443,7 +18565,7 @@
     {
       "name": "regionalMechanics.C_2",
       "description": "poddajnost druhého okrsku (100 ml/cmH2O)",
-      "valueReference": 16777353,
+      "valueReference": 16777355,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18468,7 +18590,7 @@
     {
       "name": "regionalMechanics.R_1",
       "description": "odpor dýchacích cest prvního okrsku (3 cmH2O/(l/s))",
-      "valueReference": 16777354,
+      "valueReference": 16777356,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18494,7 +18616,7 @@
     {
       "name": "regionalMechanics.R_2",
       "description": "odpor dýchacích cest druhého okrsku (3 cmH2O/(l/s))",
-      "valueReference": 16777355,
+      "valueReference": 16777357,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18520,7 +18642,7 @@
     {
       "name": "regionalMechanics.C_cw",
       "description": "poddajnost hrudní stěny (200 ml/cmH2O)",
-      "valueReference": 16777356,
+      "valueReference": 16777358,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18545,7 +18667,7 @@
     {
       "name": "regionalMechanics.Pmus",
       "description": "rozkyv tlaku dýchacích svalů (5,53 cmH2O; dopočteno na V_T 534 ml)",
-      "valueReference": 16777357,
+      "valueReference": 16777359,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18575,7 +18697,7 @@
     {
       "name": "regionalMechanics.RR",
       "description": "dechová frekvence (12/min)",
-      "valueReference": 16777358,
+      "valueReference": 16777360,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18599,7 +18721,7 @@
     {
       "name": "regionalMechanics.VD_anat",
       "description": "anatomický mrtvý prostor na jeden dech (150 ml)",
-      "valueReference": 16777359,
+      "valueReference": 16777361,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18625,7 +18747,7 @@
     {
       "name": "regionalMechanics.VA_min",
       "description": "nejnižší alveolární ventilace, kterou model unese (1,8 l/min)",
-      "valueReference": 16777360,
+      "valueReference": 16777362,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18650,7 +18772,7 @@
     {
       "name": "regionalMechanics.Pmus_max",
       "description": "nejvyšší rozkyv, který svaly udrží (500 % normálu)",
-      "valueReference": 16777361,
+      "valueReference": 16777363,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -18824,7 +18946,7 @@
     {
       "name": "regionalMechanics.VT_mech",
       "description": "dechový objem, který mechanika vyrobí",
-      "valueReference": 1174405527,
+      "valueReference": 1174405529,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18849,7 +18971,7 @@
     {
       "name": "regionalMechanics.Pmus_drive",
       "description": "úsilí, které by reflex potřeboval, aby svou ventilaci dostal přes tuhle plíci",
-      "valueReference": 1174405528,
+      "valueReference": 1174405530,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18878,7 +19000,7 @@
     {
       "name": "regionalMechanics.Pmus_used",
       "description": "úsilí, se kterým se opravdu dýchá (zadané posuvníkem, nebo vyžádané reflexem)",
-      "valueReference": 1174405529,
+      "valueReference": 1174405531,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -18907,7 +19029,7 @@
     {
       "name": "regionalMechanics.VT",
       "description": "dechový objem, se kterým model opravdu jede",
-      "valueReference": 1711276442,
+      "valueReference": 1711276444,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19019,7 +19141,7 @@
     {
       "name": "regionalMechanics.VD_VT",
       "description": "frakce mrtvého prostoru",
-      "valueReference": 1711276443,
+      "valueReference": 1711276445,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19047,7 +19169,7 @@
     },
     {
       "name": "regionalMechanics.VI_mech",
-      "valueReference": 1174405532,
+      "valueReference": 1174405534,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19312,7 +19434,7 @@
     {
       "name": "curves.pO2SweepFrom",
       "description": "Začátek přejezdu pO2 (0,1 mmHg)",
-      "valueReference": 16777362,
+      "valueReference": 16777364,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19341,7 +19463,7 @@
     {
       "name": "curves.pO2SweepTo",
       "description": "Konec přejezdu pO2 (120 mmHg)",
-      "valueReference": 16777363,
+      "valueReference": 16777365,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19370,7 +19492,7 @@
     {
       "name": "curves.pCO2SweepFrom",
       "description": "Začátek přejezdu pCO2 (1 mmHg)",
-      "valueReference": 16777364,
+      "valueReference": 16777366,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19399,7 +19521,7 @@
     {
       "name": "curves.pCO2SweepTo",
       "description": "Konec přejezdu pCO2 (70 mmHg)",
-      "valueReference": 16777365,
+      "valueReference": 16777367,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19428,7 +19550,7 @@
     {
       "name": "curves.sweepTime",
       "description": "Za jak dlouho jsou křivky nakreslené celé",
-      "valueReference": 16777366,
+      "valueReference": 16777368,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19452,7 +19574,7 @@
     {
       "name": "curves.pO2SweepTop",
       "description": "Skutečný konec přejezdu pO2",
-      "valueReference": 1711276476,
+      "valueReference": 1711276478,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19480,7 +19602,7 @@
     {
       "name": "curves.pCO2SweepTop",
       "description": "Skutečný konec přejezdu pCO2",
-      "valueReference": 1711276477,
+      "valueReference": 1711276479,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19508,7 +19630,7 @@
     {
       "name": "curves.sweepKnee",
       "description": "Jaký díl přejezdu připadne na rozsah do pO2SweepTo, když osa sahá dál",
-      "valueReference": 16777367,
+      "valueReference": 16777369,
       "causality": "parameter",
       "variability": "tunable",
       "type": "real",
@@ -19522,7 +19644,7 @@
     {
       "name": "curves.pO2Sweep",
       "description": "Osa x křivky O2: přejížděný pO2 [mmHg]",
-      "valueReference": 1711276445,
+      "valueReference": 1711276447,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19550,7 +19672,7 @@
     {
       "name": "curves.pCO2Sweep",
       "description": "Osa x křivky CO2: přejížděný pCO2 [mmHg]",
-      "valueReference": 1711276446,
+      "valueReference": 1711276448,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19578,7 +19700,7 @@
     {
       "name": "curves.ctO2CurveArterial",
       "description": "Disociační křivka O2 arteriální krve [mmol/l]",
-      "valueReference": 1711276447,
+      "valueReference": 1711276449,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19589,7 +19711,7 @@
     {
       "name": "curves.ctO2CurveVenous",
       "description": "Disociační křivka O2 venózní krve [mmol/l]",
-      "valueReference": 1711276448,
+      "valueReference": 1711276450,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19600,7 +19722,7 @@
     {
       "name": "curves.ctCO2CurveArterial",
       "description": "Disociační křivka CO2 arteriální krve [mmol/l]",
-      "valueReference": 1711276449,
+      "valueReference": 1711276451,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19611,7 +19733,7 @@
     {
       "name": "curves.ctCO2CurveVenous",
       "description": "Disociační křivka CO2 venózní krve [mmol/l]",
-      "valueReference": 1711276450,
+      "valueReference": 1711276452,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19622,7 +19744,7 @@
     {
       "name": "curves.pHCurveArterial",
       "description": "pH na arteriální křivce CO2 (klesá s pCO2)",
-      "valueReference": 1711276451,
+      "valueReference": 1711276453,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19634,7 +19756,7 @@
     {
       "name": "curves.pHCurveVenous",
       "description": "pH na venózní křivce CO2 (klesá s pCO2)",
-      "valueReference": 1711276452,
+      "valueReference": 1711276454,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19646,7 +19768,7 @@
     {
       "name": "curves.pO2PointArterial",
       "description": "Arteriální pO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276453,
+      "valueReference": 1711276455,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19674,7 +19796,7 @@
     {
       "name": "curves.ctO2PointArterial",
       "description": "Arteriální celkový O2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276454,
+      "valueReference": 1711276456,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19685,7 +19807,7 @@
     {
       "name": "curves.pO2PointVenous",
       "description": "Venózní pO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276455,
+      "valueReference": 1711276457,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19713,7 +19835,7 @@
     {
       "name": "curves.ctO2PointVenous",
       "description": "Venózní celkový O2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276456,
+      "valueReference": 1711276458,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19724,7 +19846,7 @@
     {
       "name": "curves.pCO2PointArterial",
       "description": "Arteriální pCO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276457,
+      "valueReference": 1711276459,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19752,7 +19874,7 @@
     {
       "name": "curves.ctCO2PointArterial",
       "description": "Arteriální celkový CO2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276458,
+      "valueReference": 1711276460,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19763,7 +19885,7 @@
     {
       "name": "curves.pCO2PointVenous",
       "description": "Venózní pCO2 [mmHg] -- bod na ose x",
-      "valueReference": 1711276459,
+      "valueReference": 1711276461,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19791,7 +19913,7 @@
     {
       "name": "curves.ctCO2PointVenous",
       "description": "Venózní celkový CO2 [mmol/l] -- bod na ose y",
-      "valueReference": 1711276460,
+      "valueReference": 1711276462,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19802,7 +19924,7 @@
     {
       "name": "curves.pCO2LabelArterial",
       "description": "K arteriální křivce O2: pCO2 [mmHg]",
-      "valueReference": 1711276461,
+      "valueReference": 1711276463,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19830,7 +19952,7 @@
     {
       "name": "curves.pCO2LabelVenous",
       "description": "K venózní křivce O2: pCO2 [mmHg]",
-      "valueReference": 1711276462,
+      "valueReference": 1711276464,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19858,7 +19980,7 @@
     {
       "name": "curves.sO2LabelArterial",
       "description": "K arteriální křivce CO2: sO2 [%]",
-      "valueReference": 1711276463,
+      "valueReference": 1711276465,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19886,7 +20008,7 @@
     {
       "name": "curves.sO2LabelVenous",
       "description": "K venózní křivce CO2: sO2 [%]",
-      "valueReference": 1711276464,
+      "valueReference": 1711276466,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19926,7 +20048,7 @@
     {
       "name": "curves.s",
       "description": "Poloha přejezdu, tam a zpátky",
-      "valueReference": 1711276465,
+      "valueReference": 1711276467,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19937,7 +20059,7 @@
     {
       "name": "curves.pO2x",
       "description": "Přejížděný pO2 v SI",
-      "valueReference": 1711276466,
+      "valueReference": 1711276468,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19965,7 +20087,7 @@
     {
       "name": "curves.pCO2x",
       "description": "Přejížděný pCO2 v SI",
-      "valueReference": 1711276467,
+      "valueReference": 1711276469,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -19992,7 +20114,7 @@
     },
     {
       "name": "curves.kneeO2",
-      "valueReference": 1711276468,
+      "valueReference": 1711276470,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20002,7 +20124,7 @@
     },
     {
       "name": "curves.kneeCO2",
-      "valueReference": 1711276469,
+      "valueReference": 1711276471,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20013,7 +20135,7 @@
     {
       "name": "curves.sO2Arterial",
       "description": "Saturace arteriální krve",
-      "valueReference": 1711276470,
+      "valueReference": 1711276472,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20041,7 +20163,7 @@
     {
       "name": "curves.sO2Venous",
       "description": "Saturace venózní krve",
-      "valueReference": 1711276471,
+      "valueReference": 1711276473,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20069,7 +20191,7 @@
     {
       "name": "curves.pHPointArterial",
       "description": "pH v arteriálním bodě křivky CO2",
-      "valueReference": 1711276472,
+      "valueReference": 1711276474,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20081,7 +20203,7 @@
     {
       "name": "curves.pHPointVenous",
       "description": "pH ve venózním bodě křivky CO2",
-      "valueReference": 1711276473,
+      "valueReference": 1711276475,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20093,7 +20215,7 @@
     {
       "name": "pO2Highest",
       "description": "nejvyšší PO2 ze všech zobrazovaných krví",
-      "valueReference": 1711276474,
+      "valueReference": 1711276476,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20122,7 +20244,7 @@
     {
       "name": "pCO2Highest",
       "description": "nejvyšší PCO2 ze všech zobrazovaných krví",
-      "valueReference": 1711276475,
+      "valueReference": 1711276477,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20151,7 +20273,7 @@
     {
       "name": "pO2SweepTop",
       "description": "kam dojede přejezd křivek O2 (osa x)",
-      "valueReference": 1711276476,
+      "valueReference": 1711276478,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
@@ -20180,7 +20302,7 @@
     {
       "name": "pCO2SweepTop",
       "description": "kam dojede přejezd křivek CO2 (osa x)",
-      "valueReference": 1711276477,
+      "valueReference": 1711276479,
       "causality": "local",
       "variability": "continuous",
       "type": "real",
