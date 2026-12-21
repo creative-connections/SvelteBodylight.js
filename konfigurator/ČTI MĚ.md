@@ -1,4 +1,4 @@
-# Konfigurátor FMU Lab
+# Konfigurátor Creative Connections
 
 Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez připojení k síti.
 
