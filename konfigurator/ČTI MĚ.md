@@ -34,6 +34,7 @@ Sestavit experiment nad hotovým modelem — bez instalace, bez serveru, bez př
 | Samoobslužná myčka (OPM, kvalitativní) | `metadata/self-service-car-wash.json` | 54 |
 | Nejjednodušší model oběhu | `metadata/simple-circulation.json` | 119 |
 | Jednoduchá respirace | `metadata/simple-respiration.json` | 527 |
+| Respirace s dechovým centrem (z OPM diagramu) | `metadata/simple-respiration-chemoreflex-opm.json` | 294 |
 | Jednoduchá respirace (z OPM diagramu) | `metadata/simple-respiration-opm.json` | 281 |
 | Aktivace uživatele (OPM, kvalitativní) | `metadata/user-activation-process.json` | 31 |
 
