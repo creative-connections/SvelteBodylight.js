@@ -602,6 +602,28 @@ fmu-state[data-fmu-active]::before { background: currentColor; }
 
 fmu-chart { display: block; min-width: 0; }
 .charts.two-column > fmu-chart:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* Every title on the stage says what the pickers right above already say: the experiment's name
+   (the standard page and twelve of the thirteen designed pages bind it to experiment.name), or the
+   view's (the stressed-volume page writes its own, and the view picker names it). The pickers are
+   this host's, so the host takes the titles away, not the page: the app hides its own header when it
+   shows a designed page, and the generated project has no picker, so there the title is the only
+   one and stays. Hidden for the eye only, so the page keeps its heading for a screen reader.
+   Measured at 1280 x 800: the panes start 44-49 px higher on the drawn pages. */
+#stage fmu-layout h1,
+#stage .masthead .title-row > h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+/* The OPD header wraps the title in a div of its own; left empty it would still be a flex item. */
+#stage fmu-layout div:has(> h1:only-child) { display: contents; }
 </style>
 <style>
 
